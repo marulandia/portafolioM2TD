@@ -1,20 +1,24 @@
-<!DOCTYPE html>
-<html lang="es">
+<!DOCTYPE html> <!-- Indica que este documento es HTML5 -->
+<html lang="es"> <!-- Documento en idioma español -->
 <head>
-  <meta charset="UTF-8">
-  <title>Inventario de Hilos DMC</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8"> <!-- Configura el juego de caracteres como UTF-8 -->
+  <title>Inventario de Hilos DMC</title> <!-- Título que aparece en la pestaña del navegador -->
+  <link rel="stylesheet" href="style.css"> <!-- Enlaza el archivo de estilos CSS -->
 </head>
-<body>
-<div class="contenedor-central">
-  <h1 style="text-align:center;">Inventario de Hilos DMC</h1>
 
-  <div id="hilos">
-    
-    <!-- Inventario -->
+<body>
+<div class="contenedor-central"> <!-- Contenedor principal centrado -->
+
+  <h1 style="text-align:center;">Inventario de Hilos DMC</h1> <!-- Título centrado -->
+
+  <div id="hilos"> <!-- Contenedor general para el inventario y el registro -->
+
+    <!-- Sección de Inventario -->
     <section id="inventario">
 
+      <!-- Botonera de filtros por grupo de colores -->
       <div id="filtros" class="botonera-grupo">
+        <!-- Cada botón tiene un atributo data-grupo con su categoría -->
         <button data-grupo="todos" id="mostrar-todos" class="btn">Mostrar Todos</button>
         <button data-grupo="G1" class="btn-filtro">Rojo</button>
         <button data-grupo="G2" class="btn-filtro">Rosados</button>
@@ -36,43 +40,45 @@
         <button data-grupo="G18" class="btn-filtro">Negros</button>   
       </div>
 
+      <!-- Tabla de inventario principal -->
       <table id="tabla-inventario">
         <thead>
           <tr>
-            <th>Código color</th>
-            <th>Descripción</th>
-            <th>Color</th>
-            <th>Cantidad</th>
-            <th>Resultado</th> 
+            <th>Código color</th> <!-- Código del hilo -->
+            <th>Descripción</th> <!-- Nombre o tipo de color -->
+            <th>Color</th> <!-- Color visual del hilo -->
+            <th>Cantidad</th> <!-- Cantidad disponible -->
+            <th>Resultado</th> <!-- Resultado del cálculo de stock -->
           </tr>
         </thead>
-        <tbody></tbody>
+        <tbody></tbody> <!-- Se llena dinámicamente con JavaScript -->
       </table>
     </section>
 
-    <!-- Registro -->
+    <!-- Sección de Registro -->
     <section id="registro">
       <h2>Buscador de hilos</h2>
 
-      <!-- Galería de imágenes pequeñas -->
+      <!-- Galería de imágenes en miniatura (con modal ampliable) -->
       <div class="galeria" id="galeria-hilos">
+        <!-- Cada imagen tiene ID único e índice para navegación -->
         <img src="imagenes/hilo1.jpeg" id="img-0" data-index="0" class="miniatura" alt="Hilo 1">
         <img src="imagenes/hilo2.jpeg" id="img-1" data-index="1" class="miniatura" alt="Hilo 2">
         <img src="imagenes/hilo3.jpeg" id="img-2" data-index="2" class="miniatura" alt="Hilo 3">
         <img src="imagenes/hilo4.jpeg" id="img-3" data-index="3" class="miniatura" alt="Hilo 4">
       </div>
 
-      <!-- Modal grande -->
+      <!-- Modal: visualización grande de imagen + navegación -->
       <div class="modal">
-        <span class="close">x</span>
-        <img src="imagenes/hilo1.jpeg" alt="Imagen Modal" class="image-modal">
-        <div class="modal-nav">
+        <span class="close">x</span> <!-- Botón para cerrar el modal -->
+        <img src="imagenes/hilo1.jpeg" alt="Imagen Modal" class="image-modal"> <!-- Imagen ampliada -->
+        <div class="modal-nav"> <!-- Navegación entre imágenes -->
           <button id="prev"> &lt; Anterior </button>
           <button id="next"> Siguiente &gt; </button>
         </div>
       </div>
 
-      <!-- Formulario en línea -->
+      <!-- Formulario para ingresar código y cantidad -->
       <form id="formRegistro" class="formulario-flex">
         <div class="campo-formulario">
           <label for="codigo">Código:</label>
@@ -84,12 +90,12 @@
         </div>
       </form>
 
-      <!-- Botón principal -->
+      <!-- Botón para registrar la entrada -->
       <div class="botonera">
         <button type="button" id="btnRegistrar" class="btn">Registrar</button>
       </div>
 
-      <!-- Resumen de resultados -->
+      <!-- Sección de resumen de stock -->
       <div id="resumen">
         <h3>✔ Códigos con stock suficiente</h3>
         <table border="1">
@@ -99,7 +105,7 @@
               <th>Resultado</th>
             </tr>
           </thead>
-          <tbody id="tablaCheck"></tbody>
+          <tbody id="tablaCheck"></tbody> <!-- Códigos con stock OK -->
         </table>
 
         <h3>❌ Códigos sin stock suficiente</h3>
@@ -113,20 +119,20 @@
               <th>Resultado</th>
             </tr>
           </thead>
-          <tbody id="tablaCross"></tbody>
+          <tbody id="tablaCross"></tbody> <!-- Códigos con faltante -->
         </table>
       </div>
 
-      <!-- Costos -->
+      <!-- Visualización de costos calculados -->
       <div id="costos" style="margin-top: 20px;">
         <p><strong>Costo total del proyecto:</strong> <span id="costoTotal">-</span></p>
         <p><strong>Costo de hilos a comprar:</strong> <span id="costoFaltante">-</span></p>
       </div>
 
-      <!-- Vista previa de hilo dinámico -->
+      <!-- Vista previa dinámica de hilos ingresados -->
       <div id="preview-hilos" style="text-align: center; margin: 20px 0;"></div>
 
-      <!-- Exportar y Reestablecer -->
+      <!-- Botones de exportación y reestablecer -->
       <div class="botonera">
         <button id="btnExportar" class="btn">Exportar resultados a JSON</button>
         <button id="btnReestablecer" class="btn">Reestablecer</button>
@@ -135,8 +141,8 @@
   </div>
 </div>
 
-<!-- jQuery + Script -->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-<script src="inventario.js"></script>
+<!-- jQuery y script personalizado -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script> <!-- Librería jQuery desde CDN -->
+<script src="inventario.js"></script> <!-- Script propio que maneja lógica -->
 </body>
 </html>
