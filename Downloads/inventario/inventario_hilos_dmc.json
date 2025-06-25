@@ -1,0 +1,2949 @@
+[
+  {
+    "codigo_color": "Ecru",
+    "descripcion": "Ecru/off-white",
+    "color": "f0eada",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "Blanc",
+    "descripcion": "White",
+    "color": "",
+    "Cantidad": "0,5"
+  },
+  {
+    "codigo_color": "B5200",
+    "descripcion": "Snow White",
+    "color": "ffffff",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "White",
+    "descripcion": "White",
+    "color": "fcfbf8",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "1",
+    "descripcion": "White Tin",
+    "color": "EDEDED",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "2",
+    "descripcion": "Tin",
+    "color": "C0C0C0",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3",
+    "descripcion": "Medium Tin",
+    "color": "B0B0B0",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "4",
+    "descripcion": "Dark Tin",
+    "color": "A0A0A0",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "5",
+    "descripcion": "Light Driftwood",
+    "color": "C1B19B",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "6",
+    "descripcion": "Medium Light Driftwood",
+    "color": "B3A184",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "7",
+    "descripcion": "07 Driftwood",
+    "color": "A08B6D",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "8",
+    "descripcion": "Dark Driftwood",
+    "color": "8B7355",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "9",
+    "descripcion": "Very Dark Cocoa",
+    "color": "5C4033",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "10",
+    "descripcion": "10 Very Light Tender Green",
+    "color": "E9F7E9",
+    "Cantidad": "4"
+  },
+  {
+    "codigo_color": "11",
+    "descripcion": "Light Tender Green",
+    "color": "D6EADF",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "12",
+    "descripcion": "Tender Green",
+    "color": "BFD8B8",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "13",
+    "descripcion": "13 Medium Light Nile Green",
+    "color": "B7D8B5",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "14",
+    "descripcion": "14 Pale Apple Green",
+    "color": "D8E5B0",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "15",
+    "descripcion": "Apple Green",
+    "color": "B5D99C",
+    "Cantidad": "4"
+  },
+  {
+    "codigo_color": "16",
+    "descripcion": "16 Light Chartreuse",
+    "color": "E5F77D",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "17",
+    "descripcion": "Light Yellow Plum",
+    "color": "F7E5B9",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "18",
+    "descripcion": "Yellow Plum",
+    "color": "F7D77D",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "19",
+    "descripcion": "Medium Light Autumn Gold",
+    "color": "C7A97B",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "20",
+    "descripcion": "Shrimp",
+    "color": "F7A37D",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "21",
+    "descripcion": "Light Alizarian",
+    "color": "F7B7B9",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "22",
+    "descripcion": "Alizarian",
+    "color": "E32636",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "23",
+    "descripcion": "Apple Blossom",
+    "color": "F7C6D7",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "24",
+    "descripcion": "White Lavender",
+    "color": "E3CBE3",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "25",
+    "descripcion": "Ultra Light Lavender",
+    "color": "F1E4F1",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "26",
+    "descripcion": "Pale Lavender",
+    "color": "E3CBE3",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "27",
+    "descripcion": "White Violet",
+    "color": "E6CCD9",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "28",
+    "descripcion": "Medium Light Eggplant",
+    "color": "B39EB5",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "29",
+    "descripcion": "Eggplant",
+    "color": "614051",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "30",
+    "descripcion": "Medium Light Blueberry",
+    "color": "A3B8CC",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "31",
+    "descripcion": "Blueberry",
+    "color": "4B6D9C",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "32",
+    "descripcion": "Dark Blueberry",
+    "color": "2C3E50",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "33",
+    "descripcion": "Fuchsia",
+    "color": "C154C1",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "34",
+    "descripcion": "Dark Fuchsia",
+    "color": "8B008B",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "35",
+    "descripcion": "Very Dark Fuchsia",
+    "color": "4B004B",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "150",
+    "descripcion": "Red - BRIGHT",
+    "color": "ab0249",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "151",
+    "descripcion": "Pink",
+    "color": "f0ced4",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "152",
+    "descripcion": "Tawny - DK",
+    "color": "e2a099",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "153",
+    "descripcion": "Lilac",
+    "color": "e6ccd9",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "154",
+    "descripcion": "Red - VY DK",
+    "color": "572433",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "155",
+    "descripcion": "Forget-me-not Blue",
+    "color": "9891b6",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "156",
+    "descripcion": "Blue - MED",
+    "color": "a3aed1",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "157",
+    "descripcion": "Blue - LT",
+    "color": "bbc3d9",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "158",
+    "descripcion": "Blue - DK",
+    "color": "4c526e",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "159",
+    "descripcion": "Petrol Blue - LT",
+    "color": "c7cad7",
+    "Cantidad": "5"
+  },
+  {
+    "codigo_color": "160",
+    "descripcion": "Petrol Blue - MED",
+    "color": "999fb7",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "161",
+    "descripcion": "Petrol Blue - DK",
+    "color": "7880a4",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "162",
+    "descripcion": "Baby Blue - LT",
+    "color": "dbecf5",
+    "Cantidad": "4"
+  },
+  {
+    "codigo_color": "163",
+    "descripcion": "Green",
+    "color": "4d8361",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "164",
+    "descripcion": "Green - LT",
+    "color": "c8d8b8",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "165",
+    "descripcion": "Green - BRIGHT",
+    "color": "eff4a4",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "166",
+    "descripcion": "Lime Green",
+    "color": "c0c840",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "167",
+    "descripcion": "Khaki Brown",
+    "color": "a77c49",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "168",
+    "descripcion": "Silver Gray",
+    "color": "d1d1d1",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "169",
+    "descripcion": "Pewter Gray",
+    "color": "848484",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "208",
+    "descripcion": "Lavender - VY DK",
+    "color": "835b8b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "209",
+    "descripcion": "Lavender - DK",
+    "color": "a37ba7",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "210",
+    "descripcion": "Lavender - MED",
+    "color": "c39fc3",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "211",
+    "descripcion": "Lavender - LT",
+    "color": "e3cbe3",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "221",
+    "descripcion": "Shell Pink - VY DK",
+    "color": "8,83E+45",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "223",
+    "descripcion": "Shell Pink - LT",
+    "color": "cc847c",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "224",
+    "descripcion": "Shell Pink - VY LT",
+    "color": "ebb7af",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "225",
+    "descripcion": "Shell Pink - ULT VY LT",
+    "color": "ffdfd5",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "300",
+    "descripcion": "Mahogany - VY DK",
+    "color": "6f2f00",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "301",
+    "descripcion": "Mahogany - MED",
+    "color": "b35f2b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "304",
+    "descripcion": "Red - MED",
+    "color": "b71f33",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "307",
+    "descripcion": "Lemon",
+    "color": "fded54",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "309",
+    "descripcion": "Rose - DK",
+    "color": "d62b5b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "310",
+    "descripcion": "Black",
+    "color": "000000",
+    "Cantidad": "12"
+  },
+  {
+    "codigo_color": "311",
+    "descripcion": "Blue - MED",
+    "color": "1c5066",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "312",
+    "descripcion": "Baby Blue - VY DK",
+    "color": "35668b",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "315",
+    "descripcion": "Antique Mauve - MED DK",
+    "color": "814952",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "316",
+    "descripcion": "Antique Mauve - MED",
+    "color": "b7737f",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "317",
+    "descripcion": "Pewter Gray",
+    "color": "6c6c6c",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "318",
+    "descripcion": "Steel Gray - LT",
+    "color": "ababab",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "319",
+    "descripcion": "Pistachio Green - VY DK",
+    "color": "205f2e",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "320",
+    "descripcion": "Pistachio Green - MED",
+    "color": "69885a",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "321",
+    "descripcion": "Red",
+    "color": "c72b3b",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "322",
+    "descripcion": "Baby Blue",
+    "color": "5a8fb8",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "326",
+    "descripcion": "Rose - VY DK",
+    "color": "b33b4b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "327",
+    "descripcion": "Violet",
+    "color": "633666",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "333",
+    "descripcion": "Blue Violet - VY DK",
+    "color": "5c5478",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "334",
+    "descripcion": "Baby Blue - MED",
+    "color": "739fc1",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "335",
+    "descripcion": "Rose",
+    "color": "ee546e",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "336",
+    "descripcion": "Blue",
+    "color": "253b73",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "340",
+    "descripcion": "Blue Violet - MED",
+    "color": "ada7c7",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "341",
+    "descripcion": "Blue Violet - LT",
+    "color": "b7bfdd",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "347",
+    "descripcion": "Salmon - VY DK",
+    "color": "bf2d2d",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "349",
+    "descripcion": "Coral - DK",
+    "color": "d21035",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "350",
+    "descripcion": "Coral - MED",
+    "color": "e04848",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "351",
+    "descripcion": "Coral",
+    "color": "e96a67",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "352",
+    "descripcion": "Coral - LT",
+    "color": "fd9c97",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "353",
+    "descripcion": "Peach",
+    "color": "fed7cc",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "355",
+    "descripcion": "Terra Cotta - DK",
+    "color": "984436",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "356",
+    "descripcion": "Terra Cotta - MED",
+    "color": "c56a5b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "367",
+    "descripcion": "Pistachio Green - DK",
+    "color": "617a52",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "368",
+    "descripcion": "Pistachio Green - LT",
+    "color": "a6c298",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "369",
+    "descripcion": "Pistachio Green - VY LT",
+    "color": "d7edcc",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "370",
+    "descripcion": "Mustard - MED",
+    "color": "b89d64",
+    "Cantidad": "4"
+  },
+  {
+    "codigo_color": "371",
+    "descripcion": "Mustard",
+    "color": "bfa671",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "372",
+    "descripcion": "Mustard - LT",
+    "color": "ccb784",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "400",
+    "descripcion": "Mahogany - DK",
+    "color": "8f430f",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "402",
+    "descripcion": "Mahogany - VY LT",
+    "color": "f7a777",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "407",
+    "descripcion": "Desert Sand - DK",
+    "color": "bb8161",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "413",
+    "descripcion": "Pewter Gray - DK",
+    "color": "565656",
+    "Cantidad": "5"
+  },
+  {
+    "codigo_color": "414",
+    "descripcion": "Steel Gray - DK",
+    "color": "8c8c8c",
+    "Cantidad": "5"
+  },
+  {
+    "codigo_color": "415",
+    "descripcion": "Pearl Gray",
+    "color": "d3d3d6",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "420",
+    "descripcion": "Hazelnut Brown - DK",
+    "color": "a07042",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "422",
+    "descripcion": "Hazelnut Brown - LT",
+    "color": "c69f7b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "433",
+    "descripcion": "Brown - MED",
+    "color": "7a451f",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "434",
+    "descripcion": "Brown - LT",
+    "color": "9,85E+35",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "435",
+    "descripcion": "Brown - VY LT",
+    "color": "b87748",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "436",
+    "descripcion": "Tan",
+    "color": "cb9051",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "437",
+    "descripcion": "Tan - LT",
+    "color": "e4bb8e",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "444",
+    "descripcion": "Lemon - DK",
+    "color": "ffd600",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "445",
+    "descripcion": "Lemon - LT",
+    "color": "fffb8b",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "451",
+    "descripcion": "Shell Gray - DK",
+    "color": "917b73",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "452",
+    "descripcion": "Shell Gray - MED",
+    "color": "c0b3ae",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "453",
+    "descripcion": "Shell Gray - LT",
+    "color": "d7cecb",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "469",
+    "descripcion": "Avocado Green",
+    "color": "72843c",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "470",
+    "descripcion": "Avocado Green - LT",
+    "color": "94ab4f",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "471",
+    "descripcion": "Avocado Green - VY LT",
+    "color": "aebf79",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "472",
+    "descripcion": "Avocado Green - ULT LT",
+    "color": "d8e498",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "498",
+    "descripcion": "Red - DK",
+    "color": "a7132b",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "500",
+    "descripcion": "Blue Green - VY DK",
+    "color": "044d33",
+    "Cantidad": "6"
+  },
+  {
+    "codigo_color": "501",
+    "descripcion": "Blue Green - DK",
+    "color": "396f52",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "502",
+    "descripcion": "Blue Green",
+    "color": "5b9071",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "503",
+    "descripcion": "Blue Green - MED",
+    "color": "7bac94",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "504",
+    "descripcion": "Blue Green - VY LT",
+    "color": "c4decc",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "505",
+    "descripcion": "Grass Green - DK",
+    "color": "338362",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "517",
+    "descripcion": "Wedgewood - DK",
+    "color": "3b768f",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "518",
+    "descripcion": "Wedgewood - LT",
+    "color": "4f93a7",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "519",
+    "descripcion": "Sky Blue",
+    "color": "7eb1c8",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "520",
+    "descripcion": "Fern Green - DK",
+    "color": "666d4f",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "522",
+    "descripcion": "Fern Green",
+    "color": "969e7e",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "523",
+    "descripcion": "Fern Green - LT",
+    "color": "abb197",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "524",
+    "descripcion": "Fern Green - VY LT",
+    "color": "c4cdac",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "535",
+    "descripcion": "Ash Gray - VY LT",
+    "color": "636458",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "543",
+    "descripcion": "Beige Brown - ULT VY LT",
+    "color": "f2e3ce",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "550",
+    "descripcion": "Violet - VY DK",
+    "color": "5c184e",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "552",
+    "descripcion": "Violet - MED",
+    "color": "803a6b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "553",
+    "descripcion": "Violet",
+    "color": "a3638b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "554",
+    "descripcion": "Violet - LT",
+    "color": "dbb3cb",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "561",
+    "descripcion": "Jade - VY DK",
+    "color": "2c6a45",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "562",
+    "descripcion": "Jade - MED",
+    "color": "53976a",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "563",
+    "descripcion": "Jade - LT",
+    "color": "8fc098",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "564",
+    "descripcion": "Jade - VY LT",
+    "color": "a7cdaf",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "580",
+    "descripcion": "Moss Green - DK",
+    "color": "888d33",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "581",
+    "descripcion": "Moss Green",
+    "color": "a7ae38",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "597",
+    "descripcion": "Turquoise",
+    "color": "5ba3b3",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "598",
+    "descripcion": "Turquoise - LT",
+    "color": "90c3cc",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "600",
+    "descripcion": "Cranberry - VY DK",
+    "color": "cd2f63",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "601",
+    "descripcion": "Cranberry - DK",
+    "color": "d1286a",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "602",
+    "descripcion": "Cranberry - MED",
+    "color": "e24874",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "603",
+    "descripcion": "Cranberry - LT MED",
+    "color": "ffa4be",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "604",
+    "descripcion": "Cranberry - LT",
+    "color": "ffb0be",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "605",
+    "descripcion": "Cranberry - VY LT",
+    "color": "ffc0cd",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "606",
+    "descripcion": "Orange-red - BRIGHT",
+    "color": "fa3203",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "608",
+    "descripcion": "Orange - BRIGHT",
+    "color": "fd5d35",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "610",
+    "descripcion": "Drab Brown - DK",
+    "color": "796047",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "611",
+    "descripcion": "Drab Brown",
+    "color": "967656",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "612",
+    "descripcion": "Drab Brown - LT",
+    "color": "bc9a78",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "613",
+    "descripcion": "Drab Brown - VY LT",
+    "color": "dcc4aa",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "632",
+    "descripcion": "Desert Sand - ULT VY DK",
+    "color": "875539",
+    "Cantidad": "0,5"
+  },
+  {
+    "codigo_color": "640",
+    "descripcion": "Beige Gray - VY DK",
+    "color": "857b61",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "642",
+    "descripcion": "Beige Gray - DK",
+    "color": "a49878",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "644",
+    "descripcion": "Beige Gray - MED",
+    "color": "ddd8cb",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "645",
+    "descripcion": "Beaver Gray - VY DK",
+    "color": "6e655c",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "646",
+    "descripcion": "Beaver Gray - DK",
+    "color": "877d73",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "647",
+    "descripcion": "Beaver Gray - MED",
+    "color": "b0a69c",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "648",
+    "descripcion": "Beaver Gray - LT",
+    "color": "bcb4ac",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "666",
+    "descripcion": "Red - BRIGHT",
+    "color": "e31d42",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "676",
+    "descripcion": "Old Gold - LT",
+    "color": "e5ce97",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "677",
+    "descripcion": "Old Gold - VY LT",
+    "color": "f5eccb",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "680",
+    "descripcion": "Old Gold - DK",
+    "color": "bc8d0e",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "699",
+    "descripcion": "Green",
+    "color": "56517",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "700",
+    "descripcion": "Green - BRIGHT",
+    "color": "07731b",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "701",
+    "descripcion": "Green - LT",
+    "color": "3f8f29",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "702",
+    "descripcion": "Kelly Green",
+    "color": "47a72f",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "703",
+    "descripcion": "Chartreuse",
+    "color": "7bb547",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "704",
+    "descripcion": "Chartreuse - BRIGHT",
+    "color": "9ecf34",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "712",
+    "descripcion": "Cream",
+    "color": "fffbef",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "718",
+    "descripcion": "Plum",
+    "color": "9c2462",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "720",
+    "descripcion": "Orange Spice - DK",
+    "color": "e55c1f",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "721",
+    "descripcion": "Orange Spice - MED",
+    "color": "f27842",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "722",
+    "descripcion": "Orange Spice - LT",
+    "color": "f7976f",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "725",
+    "descripcion": "Topaz",
+    "color": "ffc840",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "726",
+    "descripcion": "Topaz - LT",
+    "color": "fdd755",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "727",
+    "descripcion": "Topaz - VY LT",
+    "color": "fff1af",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "728",
+    "descripcion": "Golden Yellow",
+    "color": "e4b468",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "729",
+    "descripcion": "Old Gold - MED",
+    "color": "d0a53e",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "730",
+    "descripcion": "Olive Green - VY DK",
+    "color": "827b30",
+    "Cantidad": "5"
+  },
+  {
+    "codigo_color": "731",
+    "descripcion": "Olive Green - DK",
+    "color": "938b37",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "732",
+    "descripcion": "Olive Green",
+    "color": "948c36",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "733",
+    "descripcion": "Olive Green - MED",
+    "color": "bcb34c",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "734",
+    "descripcion": "Olive Green - LT",
+    "color": "c7c077",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "738",
+    "descripcion": "Tan - VY LT",
+    "color": "eccc9e",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "739",
+    "descripcion": "Tan - ULT VY LT",
+    "color": "f8e4c8",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "740",
+    "descripcion": "Tangerine",
+    "color": "ff8b00",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "741",
+    "descripcion": "Tangerine - MED",
+    "color": "ffa32b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "742",
+    "descripcion": "Tangerine - LT",
+    "color": "ffbf57",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "743",
+    "descripcion": "Yellow - MED",
+    "color": "fed376",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "744",
+    "descripcion": "Yellow - PALE",
+    "color": "ffe793",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "745",
+    "descripcion": "Yellow - LT PALE",
+    "color": "ffe9ad",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "746",
+    "descripcion": "Off White",
+    "color": "fcfcee",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "747",
+    "descripcion": "Sky Blue - VY LT",
+    "color": "e5fcfd",
+    "Cantidad": "0,5"
+  },
+  {
+    "codigo_color": "754",
+    "descripcion": "Peach - LT",
+    "color": "f7cbbf",
+    "Cantidad": "5"
+  },
+  {
+    "codigo_color": "758",
+    "descripcion": "Terra Cotta - VY LT",
+    "color": "eeaa9b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "760",
+    "descripcion": "Salmon",
+    "color": "f5adad",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "761",
+    "descripcion": "Salmon - LT",
+    "color": "ffc9c9",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "762",
+    "descripcion": "Pearl Gray - VY LT",
+    "color": "ececec",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "772",
+    "descripcion": "Yellow Green - VY LT",
+    "color": "e4ecd4",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "775",
+    "descripcion": "Baby Blue - VY LT",
+    "color": "d9ebf1",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "776",
+    "descripcion": "Pink - MED",
+    "color": "fcb0b9",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "777",
+    "descripcion": "Red - DEEP",
+    "color": "913546",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "778",
+    "descripcion": "Antique Mauve - VY LT",
+    "color": "dfb3bb",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "779",
+    "descripcion": "Brown",
+    "color": "624b45",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "780",
+    "descripcion": "Topaz - ULT VY DK",
+    "color": "94631a",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "781",
+    "descripcion": "Topaz - VY DK",
+    "color": "a26d20",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "782",
+    "descripcion": "Topaz - DK",
+    "color": "ae7720",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "783",
+    "descripcion": "Topaz - MED",
+    "color": "ce9124",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "791",
+    "descripcion": "Cornflower Blue - VY DK",
+    "color": "464563",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "792",
+    "descripcion": "Cornflower Blue - DK",
+    "color": "555b7b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "793",
+    "descripcion": "Cornflower Blue - MED",
+    "color": "707da2",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "794",
+    "descripcion": "Cornflower Blue - LT",
+    "color": "8f9cc1",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "796",
+    "descripcion": "Royal Blue - DK",
+    "color": "11416d",
+    "Cantidad": "0,5"
+  },
+  {
+    "codigo_color": "797",
+    "descripcion": "Royal Blue",
+    "color": "13477d",
+    "Cantidad": "0,5"
+  },
+  {
+    "codigo_color": "798",
+    "descripcion": "Delft Blue - DK",
+    "color": "466a8e",
+    "Cantidad": "0,5"
+  },
+  {
+    "codigo_color": "799",
+    "descripcion": "Delft Blue - MED",
+    "color": "748eb6",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "800",
+    "descripcion": "Delft Blue - PALE",
+    "color": "c0ccde",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "801",
+    "descripcion": "Coffee Brown - DK",
+    "color": "653919",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "803",
+    "descripcion": "Blue - DEEP",
+    "color": "2c597c",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "806",
+    "descripcion": "Peacock Blue - DK",
+    "color": "3d95a5",
+    "Cantidad": "0,5"
+  },
+  {
+    "codigo_color": "807",
+    "descripcion": "Peacock Blue",
+    "color": "64abba",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "809",
+    "descripcion": "Delft Blue",
+    "color": "94a8c6",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "813",
+    "descripcion": "Blue - LT",
+    "color": "a1c2d7",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "814",
+    "descripcion": "Garnet - DK",
+    "color": "7b001b",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "815",
+    "descripcion": "Garnet - MED",
+    "color": "87071f",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "816",
+    "descripcion": "Garnet",
+    "color": "970b23",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "817",
+    "descripcion": "Coral Red - VY DK",
+    "color": "bb051f",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "818",
+    "descripcion": "Baby Pink",
+    "color": "ffdfd9",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "819",
+    "descripcion": "Baby Pink - LT",
+    "color": "ffeeeb",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "820",
+    "descripcion": "Royal Blue - VY DK",
+    "color": "0e365c",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "822",
+    "descripcion": "Beige Gray - LT",
+    "color": "e7e2d3",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "823",
+    "descripcion": "Blue - DK",
+    "color": "213063",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "824",
+    "descripcion": "Blue - VY DK",
+    "color": "396987",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "825",
+    "descripcion": "Blue - DK",
+    "color": "4781a5",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "826",
+    "descripcion": "Blue - MED",
+    "color": "6b9ebf",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "827",
+    "descripcion": "Blue - VY LT",
+    "color": "bddded",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "828",
+    "descripcion": "Blue - ULT VY LT",
+    "color": "c5e8ed",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "829",
+    "descripcion": "Golden Olive - VY DK",
+    "color": "7e6b42",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "830",
+    "descripcion": "Golden Olive - DK",
+    "color": "8d784b",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "831",
+    "descripcion": "Golden Olive - MED",
+    "color": "aa8f56",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "832",
+    "descripcion": "Golden Olive",
+    "color": "bd9b51",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "833",
+    "descripcion": "Golden Olive - LT",
+    "color": "c8ab6c",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "834",
+    "descripcion": "Golden Olive - VY LT",
+    "color": "dbbe7f",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "838",
+    "descripcion": "Beige Brown - VY DK",
+    "color": "594937",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "839",
+    "descripcion": "Beige Brown - DK",
+    "color": "675541",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "840",
+    "descripcion": "Beige Brown - MED",
+    "color": "9a7c5c",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "841",
+    "descripcion": "Beige Brown - LT",
+    "color": "b69b7e",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "842",
+    "descripcion": "Beige Brown - VY LT",
+    "color": "d1baa1",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "844",
+    "descripcion": "Beaver Gray - ULT DK",
+    "color": "484848",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "868",
+    "descripcion": "Hazel Nut Brown",
+    "color": "",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "869",
+    "descripcion": "Hazelnut Brown - VY DK",
+    "color": "8,35E+41",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "890",
+    "descripcion": "Pistachio Green - ULT DK",
+    "color": "174923",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "891",
+    "descripcion": "Carnation - DK",
+    "color": "ff5773",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "892",
+    "descripcion": "Carnation - MED",
+    "color": "ff798c",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "893",
+    "descripcion": "Carnation - LT",
+    "color": "fc90a2",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "894",
+    "descripcion": "Carnation - VY LT",
+    "color": "ffb2bb",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "895",
+    "descripcion": "Hunter Green - VY DK",
+    "color": "1b5300",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "898",
+    "descripcion": "Coffee Brown - VY DK",
+    "color": "492a13",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "899",
+    "descripcion": "Rose - MED",
+    "color": "f27688",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "900",
+    "descripcion": "Burnt Orange - DK",
+    "color": "d15807",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "902",
+    "descripcion": "Garnet - VY DK",
+    "color": "822637",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "904",
+    "descripcion": "Parrot Green - VY DK",
+    "color": "557822",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "905",
+    "descripcion": "Parrot Green - DK",
+    "color": "",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "906",
+    "descripcion": "Parrot Green - MED",
+    "color": "7fb335",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "907",
+    "descripcion": "Parrot Green - LT",
+    "color": "c7e666",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "909",
+    "descripcion": "Emerald Green - VY DK",
+    "color": "156f49",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "910",
+    "descripcion": "Emerald Green - DK",
+    "color": "1,87E+58",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "911",
+    "descripcion": "Emerald Green - MED",
+    "color": "189065",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "912",
+    "descripcion": "Emerald Green - LT",
+    "color": "1b9d6b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "913",
+    "descripcion": "Nile Green - MED",
+    "color": "6dab77",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "915",
+    "descripcion": "Plum - DK",
+    "color": "820043",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "917",
+    "descripcion": "Plum - MED",
+    "color": "9b1359",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "918",
+    "descripcion": "Red Copper - DK",
+    "color": "82340a",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "919",
+    "descripcion": "Red Copper",
+    "color": "a64510",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "920",
+    "descripcion": "Copper - MED",
+    "color": "ac5414",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "921",
+    "descripcion": "Copper",
+    "color": "c66218",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "922",
+    "descripcion": "Copper - LT",
+    "color": "e27323",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "924",
+    "descripcion": "Gray Green - VY DK",
+    "color": "566a6a",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "926",
+    "descripcion": "Gray Green - MED",
+    "color": "98aeae",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "927",
+    "descripcion": "Gray Green - LT",
+    "color": "bdcbcb",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "928",
+    "descripcion": "Gray Green - VY LT",
+    "color": "dde3e3",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "930",
+    "descripcion": "Antique Blue - DK",
+    "color": "455c71",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "931",
+    "descripcion": "Antique Blue - MED",
+    "color": "6a859e",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "932",
+    "descripcion": "Antique Blue - LT",
+    "color": "a2b5c6",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "934",
+    "descripcion": "Avocado Green - BLACK",
+    "color": "313919",
+    "Cantidad": "4"
+  },
+  {
+    "codigo_color": "935",
+    "descripcion": "Avocado Green - DK",
+    "color": "424d21",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "936",
+    "descripcion": "Avocado Green - VY DK",
+    "color": "4c5826",
+    "Cantidad": "4"
+  },
+  {
+    "codigo_color": "937",
+    "descripcion": "Avocado Green - MED",
+    "color": "627133",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "938",
+    "descripcion": "Coffee Brown - ULT DK",
+    "color": "361f0e",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "939",
+    "descripcion": "Blue - VY DK",
+    "color": "1b2853",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "943",
+    "descripcion": "Aquamarine - MED",
+    "color": "3d9384",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "945",
+    "descripcion": "Tawny",
+    "color": "fbd5bb",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "946",
+    "descripcion": "Burnt Orange - MED",
+    "color": "eb6307",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "947",
+    "descripcion": "Burnt Orange",
+    "color": "ff7b4d",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "948",
+    "descripcion": "Peach - VY LT",
+    "color": "fee7da",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "950",
+    "descripcion": "Desert Sand - LT",
+    "color": "eed3c4",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "951",
+    "descripcion": "Tawny - LT",
+    "color": "ffe2cf",
+    "Cantidad": "5"
+  },
+  {
+    "codigo_color": "954",
+    "descripcion": "Nile Green",
+    "color": "88ba91",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "955",
+    "descripcion": "Nile Green - LT",
+    "color": "a2d6ad",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "956",
+    "descripcion": "Geranium",
+    "color": "ff9191",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "957",
+    "descripcion": "Geranium - PALE",
+    "color": "fdb5b5",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "958",
+    "descripcion": "Seagreen - DK",
+    "color": "3eb6a1",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "959",
+    "descripcion": "Seagreen - MED",
+    "color": "59c7b4",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "961",
+    "descripcion": "Dusty Rose - DK",
+    "color": "cf7373",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "962",
+    "descripcion": "Dusty Rose - MED",
+    "color": "e68a8a",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "963",
+    "descripcion": "Dusty Rose - ULT VY LT",
+    "color": "ffd7d7",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "964",
+    "descripcion": "Seagreen - LT",
+    "color": "a9e2d8",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "966",
+    "descripcion": "Baby Green - MED",
+    "color": "b9d7c0",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "967",
+    "descripcion": "Peach - LT",
+    "color": "ffded5",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "970",
+    "descripcion": "Pumpkin - LT",
+    "color": "f78b13",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "971",
+    "descripcion": "Pumpkin",
+    "color": "f67f00",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "972",
+    "descripcion": "Canary - DEEP",
+    "color": "ffb515",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "973",
+    "descripcion": "Canary - BRIGHT",
+    "color": "ffe300",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "975",
+    "descripcion": "Golden Brown - DK",
+    "color": "914f12",
+    "Cantidad": "0,5"
+  },
+  {
+    "codigo_color": "976",
+    "descripcion": "Golden Brown - MED",
+    "color": "c28142",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "977",
+    "descripcion": "Golden Brown - LT",
+    "color": "dc9c56",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "986",
+    "descripcion": "Forest Green - VY DK",
+    "color": "405230",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "987",
+    "descripcion": "Forest Green - DK",
+    "color": "587141",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "988",
+    "descripcion": "Forest Green - MED",
+    "color": "738b5b",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "989",
+    "descripcion": "Forest Green",
+    "color": "8da675",
+    "Cantidad": "0,5"
+  },
+  {
+    "codigo_color": "991",
+    "descripcion": "Aquamarine - DK",
+    "color": "477b6e",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "992",
+    "descripcion": "Aquamarine - LT",
+    "color": "6fae9f",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "993",
+    "descripcion": "Aquamarine - VY LT",
+    "color": "90c0b4",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "995",
+    "descripcion": "Electric Blue - DK",
+    "color": "2696b6",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "996",
+    "descripcion": "Electric Blue - MED",
+    "color": "30c2ec",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3011",
+    "descripcion": "Khaki Green - DK",
+    "color": "898a58",
+    "Cantidad": "4"
+  },
+  {
+    "codigo_color": "3012",
+    "descripcion": "Khaki Green - MED",
+    "color": "a6a75d",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3013",
+    "descripcion": "Khaki Green - LT",
+    "color": "b9b982",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3021",
+    "descripcion": "Brown Gray - VY DK",
+    "color": "4f4b41",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3022",
+    "descripcion": "Brown Gray - MED",
+    "color": "8e9078",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3023",
+    "descripcion": "Brown Gray - LT",
+    "color": "b1aa97",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3024",
+    "descripcion": "Brown Gray - VY LT",
+    "color": "ebeae7",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3031",
+    "descripcion": "Mocha Brown - VY DK",
+    "color": "4b3c2a",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "3032",
+    "descripcion": "Mocha Brown - MED",
+    "color": "b39f8b",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3033",
+    "descripcion": "Mocha Brown - VY LT",
+    "color": "e3d8cc",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3041",
+    "descripcion": "Antique Violet - MED",
+    "color": "956f7c",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3042",
+    "descripcion": "Antique Violet - LT",
+    "color": "b79da7",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3045",
+    "descripcion": "Yellow Beige - DK",
+    "color": "bc966a",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3046",
+    "descripcion": "Yellow Beige - MED",
+    "color": "d8bc9a",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3047",
+    "descripcion": "Yellow Beige - LT",
+    "color": "e7d6c1",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3051",
+    "descripcion": "Green Gray - DK",
+    "color": "5f6648",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3052",
+    "descripcion": "Green Gray - MED",
+    "color": "889268",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3053",
+    "descripcion": "Green Gray",
+    "color": "9ca482",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3064",
+    "descripcion": "Desert Sand",
+    "color": "c48e70",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3072",
+    "descripcion": "Beaver Gray - VY LT",
+    "color": "e6e8e8",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3078",
+    "descripcion": "Golden Yellow - VY LT",
+    "color": "fdf9cd",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "3325",
+    "descripcion": "Baby Blue - LT",
+    "color": "b8d2e6",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3326",
+    "descripcion": "Rose - LT",
+    "color": "fbadb4",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3328",
+    "descripcion": "Salmon - DK",
+    "color": "e36d6d",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3340",
+    "descripcion": "Apricot - MED",
+    "color": "ff836f",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3341",
+    "descripcion": "Apricot",
+    "color": "fcab98",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3345",
+    "descripcion": "Hunter Green - DK",
+    "color": "1b5915",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3346",
+    "descripcion": "Hunter Green",
+    "color": "406a3a",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3347",
+    "descripcion": "Yellow Green - MED",
+    "color": "71935c",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3348",
+    "descripcion": "Yellow Green - LT",
+    "color": "ccd9b1",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3350",
+    "descripcion": "Dusty Rose - ULT DK",
+    "color": "bc4365",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3354",
+    "descripcion": "Dusty Rose - LT",
+    "color": "e4a6ac",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3362",
+    "descripcion": "Pine Green - DK",
+    "color": "5e6b47",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3363",
+    "descripcion": "Pine Green - MED",
+    "color": "728256",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3364",
+    "descripcion": "Pine Green",
+    "color": "83975f",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3371",
+    "descripcion": "Black Brown",
+    "color": "1e1108",
+    "Cantidad": "4"
+  },
+  {
+    "codigo_color": "3607",
+    "descripcion": "Plum - LT",
+    "color": "c54989",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3608",
+    "descripcion": "Plum - VY LT",
+    "color": "ea9cc4",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3609",
+    "descripcion": "Plum - ULT LT",
+    "color": "f4aed5",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3685",
+    "descripcion": "Mauve - VY DK",
+    "color": "881531",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3687",
+    "descripcion": "Mauve",
+    "color": "c96b70",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3688",
+    "descripcion": "Mauve - MED",
+    "color": "e7a9ac",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3689",
+    "descripcion": "Mauve - LT",
+    "color": "fbbfc2",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3705",
+    "descripcion": "Melon - DK",
+    "color": "ff7992",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3706",
+    "descripcion": "Melon - MED",
+    "color": "ffadbc",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3708",
+    "descripcion": "Melon - LT",
+    "color": "ffcbd5",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3712",
+    "descripcion": "Salmon - MED",
+    "color": "f18787",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3713",
+    "descripcion": "Salmon - VY LT",
+    "color": "ffe2e2",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3716",
+    "descripcion": "Dusty Rose - VY LT",
+    "color": "ffbdbd",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3721",
+    "descripcion": "Shell Pink - DK",
+    "color": "a14b51",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3722",
+    "descripcion": "Shell Pink - MED",
+    "color": "bc6c64",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3726",
+    "descripcion": "Antique Mauve - DK",
+    "color": "9b5b66",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3727",
+    "descripcion": "Antique Mauve - LT",
+    "color": "dba9b2",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3731",
+    "descripcion": "Dusty Rose - VY DK",
+    "color": "da6783",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3733",
+    "descripcion": "Dusty Rose",
+    "color": "e8879b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3740",
+    "descripcion": "Antique Violet - DK",
+    "color": "785762",
+    "Cantidad": "4"
+  },
+  {
+    "codigo_color": "3743",
+    "descripcion": "Antique Violet - VY LT",
+    "color": "d7cbd3",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3746",
+    "descripcion": "Blue Violet - DK",
+    "color": "776b98",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3747",
+    "descripcion": "Blue Violet - VY LT",
+    "color": "d3d7ed",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3750",
+    "descripcion": "Antique Blue - VY DK",
+    "color": "384c5e",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3752",
+    "descripcion": "Antique Blue - VY LT",
+    "color": "c7d1db",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3753",
+    "descripcion": "Antique Blue - ULT VY LT",
+    "color": "dbe2e9",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3755",
+    "descripcion": "Baby Blue (?)",
+    "color": "93b4ce",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3756",
+    "descripcion": "Baby Blue",
+    "color": "eefcfc",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3760",
+    "descripcion": "Wedgewood - MED",
+    "color": "3e85a2",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3761",
+    "descripcion": "Sky Blue - LT",
+    "color": "acd8e2",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3765",
+    "descripcion": "Peacock Blue - VY DK",
+    "color": "347f8c",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3766",
+    "descripcion": "Peacock Blue - LT",
+    "color": "99cfd9",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3768",
+    "descripcion": "Gray Green - DK",
+    "color": "657f7f",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3770",
+    "descripcion": "Tawny - VY LT",
+    "color": "ffeee3",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3771",
+    "descripcion": "Peach - DK",
+    "color": "f4bba9",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3772",
+    "descripcion": "Desert Sand - VY DK",
+    "color": "a06c50",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3773",
+    "descripcion": "Desert Sand - MED",
+    "color": "b67552",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3774",
+    "descripcion": "Desert Sand - VY LT",
+    "color": "f3e1d7",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3776",
+    "descripcion": "Mahogany - LT",
+    "color": "cf7939",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "3777",
+    "descripcion": "Terra Cotta - VY DK",
+    "color": "863022",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3778",
+    "descripcion": "Terra Cotta - LT",
+    "color": "d98978",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3779",
+    "descripcion": "Terra Cotta - ULT VY LT",
+    "color": "f8cac8",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3781",
+    "descripcion": "Mocha Brown - DK",
+    "color": "6b5743",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3782",
+    "descripcion": "Mocha Brown - LT",
+    "color": "d2bca6",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3787",
+    "descripcion": "Brown Gray - DK",
+    "color": "625d50",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3790",
+    "descripcion": "Beige Gray - ULT DK",
+    "color": "7f6a55",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3799",
+    "descripcion": "Pewter Gray - VY DK",
+    "color": "424242",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3801",
+    "descripcion": "Melon - VY DK",
+    "color": "e74967",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3802",
+    "descripcion": "Antique Mauve - VY DK",
+    "color": "714149",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3803",
+    "descripcion": "Mauve - DK",
+    "color": "ab3357",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3804",
+    "descripcion": "Cyclamen Pink - DK",
+    "color": "e02876",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3805",
+    "descripcion": "Cyclamen Pink",
+    "color": "f3478b",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3806",
+    "descripcion": "Cyclamen Pink - LT",
+    "color": "ff8cae",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3807",
+    "descripcion": "Cornflower Blue",
+    "color": "60678c",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3808",
+    "descripcion": "Turquoise - ULT VY DK",
+    "color": "366970",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3809",
+    "descripcion": "Turquoise - VY DK",
+    "color": "3f7c85",
+    "Cantidad": "0,5"
+  },
+  {
+    "codigo_color": "3810",
+    "descripcion": "Turquoise - DK",
+    "color": "488e9a",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3811",
+    "descripcion": "Turquoise - VY LT",
+    "color": "bce3e6",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3812",
+    "descripcion": "Seagreen - VY DK",
+    "color": "2f8c84",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3813",
+    "descripcion": "Blue Green - LT",
+    "color": "b2d4bd",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "3814",
+    "descripcion": "Aquamarine",
+    "color": "508b7d",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3815",
+    "descripcion": "Celadon Green - DK",
+    "color": "477759",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3816",
+    "descripcion": "Celadon Green",
+    "color": "65a57d",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3817",
+    "descripcion": "Celadon Green - LT",
+    "color": "99c3aa",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3818",
+    "descripcion": "Emerald Green - ULT VY DK",
+    "color": "115a3b",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3819",
+    "descripcion": "Moss Green - LT",
+    "color": "e0e868",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3820",
+    "descripcion": "Straw - DK",
+    "color": "dfb65f",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3821",
+    "descripcion": "Straw",
+    "color": "f3ce75",
+    "Cantidad": "4"
+  },
+  {
+    "codigo_color": "3822",
+    "descripcion": "Straw - LT",
+    "color": "f6dc98",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3823",
+    "descripcion": "Yellow - ULT PALE",
+    "color": "fffde3",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3824",
+    "descripcion": "Apricot - LT",
+    "color": "fecdc2",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3825",
+    "descripcion": "Pumpkin - PALE",
+    "color": "fdbd96",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3826",
+    "descripcion": "Golden Brown",
+    "color": "ad7239",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3827",
+    "descripcion": "Golden Brown - PALE",
+    "color": "f7bb77",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3828",
+    "descripcion": "Hazelnut Brown",
+    "color": "b78b61",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3829",
+    "descripcion": "Old Gold - VY DK",
+    "color": "a98204",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3830",
+    "descripcion": "Terra Cotta",
+    "color": "b95544",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3831",
+    "descripcion": "Raspberry - DK",
+    "color": "b32f48",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3832",
+    "descripcion": "Raspberry - MED",
+    "color": "db556e",
+    "Cantidad": "0,5"
+  },
+  {
+    "codigo_color": "3833",
+    "descripcion": "Raspberry - LT",
+    "color": "ea8699",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3834",
+    "descripcion": "Grape - DK",
+    "color": "72375d",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3835",
+    "descripcion": "Grape - MED",
+    "color": "946083",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3836",
+    "descripcion": "Grape - LT",
+    "color": "ba91aa",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3837",
+    "descripcion": "Lavender - ULT DK",
+    "color": "6c3a6e",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3838",
+    "descripcion": "Lavender Blue - DK",
+    "color": "5c7294",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3839",
+    "descripcion": "Lavender Blue - MED",
+    "color": "7b8eab",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3840",
+    "descripcion": "Lavender Blue - LT",
+    "color": "b0c0da",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3841",
+    "descripcion": "Baby Blue - PALE",
+    "color": "cddfed",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3842",
+    "descripcion": "Wedgewood - DK",
+    "color": "32667c",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3843",
+    "descripcion": "Electric Blue",
+    "color": "14aad0",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3844",
+    "descripcion": "Bright Turquoise - DK",
+    "color": "12aeba",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3845",
+    "descripcion": "Bright Turquoise - MED",
+    "color": "04c4ca",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3846",
+    "descripcion": "Bright Turquoise - LT",
+    "color": "06e3e6",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3847",
+    "descripcion": "Teal Green - DK",
+    "color": "347d75",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3848",
+    "descripcion": "Teal Green - MED",
+    "color": "559392",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3849",
+    "descripcion": "Teal Green - LT",
+    "color": "52b3a4",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3850",
+    "descripcion": "Bright Green - DK",
+    "color": "378477",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3851",
+    "descripcion": "Bright Green - LT",
+    "color": "49b3a1",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3852",
+    "descripcion": "Straw - VY DK",
+    "color": "cd9d37",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3853",
+    "descripcion": "Autumn Gold - DK",
+    "color": "f29746",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3854",
+    "descripcion": "Autumn Gold - MED",
+    "color": "f2af68",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3855",
+    "descripcion": "Autumn Gold - LT",
+    "color": "fad396",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3856",
+    "descripcion": "Mahogany - ULT VY LT",
+    "color": "ffd3b5",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3857",
+    "descripcion": "Rosewood - DK",
+    "color": "68251a",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3858",
+    "descripcion": "Rosewood - MED",
+    "color": "964a3f",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3859",
+    "descripcion": "Rosewood - LT",
+    "color": "ba8b7c",
+    "Cantidad": "0"
+  },
+  {
+    "codigo_color": "3860",
+    "descripcion": "Cocoa",
+    "color": "7d5d57",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3861",
+    "descripcion": "Cocoa - LT",
+    "color": "a68881",
+    "Cantidad": "3"
+  },
+  {
+    "codigo_color": "3862",
+    "descripcion": "Mocha Beige - DK",
+    "color": "8a6e4e",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3863",
+    "descripcion": "Mocha Beige - MED",
+    "color": "a4835c",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3864",
+    "descripcion": "Mocha Beige - LT",
+    "color": "cbb69c",
+    "Cantidad": "2"
+  },
+  {
+    "codigo_color": "3865",
+    "descripcion": "Winter White",
+    "color": "f9f7f1",
+    "Cantidad": "1"
+  },
+  {
+    "codigo_color": "3866",
+    "descripcion": "Mocha Brown - ULT VY LT",
+    "color": "faf6f0",
+    "Cantidad": "1"
+  }
+
+]

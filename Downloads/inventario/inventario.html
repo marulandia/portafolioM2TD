@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventario de Hilos DMC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="contenedor-central">
+  <h1 style="text-align:center;">Inventario de Hilos DMC</h1>
+
+  <div id="hilos">
+    
+    <!-- Inventario -->
+    <section id="inventario">
+
+      <div id="filtros" class="botonera-grupo">
+        <button data-grupo="todos" id="mostrar-todos" class="btn">Mostrar Todos</button>
+        <button data-grupo="G1" class="btn-filtro">Rojo</button>
+        <button data-grupo="G2" class="btn-filtro">Rosados</button>
+        <button data-grupo="G3" class="btn-filtro">Rojos oscuros</button>
+        <button data-grupo="G4" class="btn-filtro">Morados</button>
+        <button data-grupo="G5" class="btn-filtro">Azules claros</button>
+        <button data-grupo="G6" class="btn-filtro">Azules oscuros</button>
+        <button data-grupo="G7" class="btn-filtro">Turquesa</button>
+        <button data-grupo="G8" class="btn-filtro">Verdes grises</button>
+        <button data-grupo="G9" class="btn-filtro">Verdes</button>
+        <button data-grupo="G10" class="btn-filtro">Verdes oscuros</button>
+        <button data-grupo="G11" class="btn-filtro">Verdes marrones</button>
+        <button data-grupo="G12" class="btn-filtro">Marrones claros</button>
+        <button data-grupo="G13" class="btn-filtro">Amarillos</button>
+        <button data-grupo="G14" class="btn-filtro">Naranjos</button>
+        <button data-grupo="G15" class="btn-filtro">Marrón</button>
+        <button data-grupo="G16" class="btn-filtro">Marrones oscuros</button>
+        <button data-grupo="G17" class="btn-filtro">Grises</button>
+        <button data-grupo="G18" class="btn-filtro">Negros</button>   
+      </div>
+
+      <table id="tabla-inventario">
+        <thead>
+          <tr>
+            <th>Código color</th>
+            <th>Descripción</th>
+            <th>Color</th>
+            <th>Cantidad</th>
+            <th>Resultado</th> 
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- Registro -->
+    <section id="registro">
+      <h2>Buscador de hilos</h2>
+
+      <!-- Galería de imágenes pequeñas -->
+      <div class="galeria" id="galeria-hilos">
+        <img src="imagenes/hilo1.jpeg" id="img-0" data-index="0" class="miniatura" alt="Hilo 1">
+        <img src="imagenes/hilo2.jpeg" id="img-1" data-index="1" class="miniatura" alt="Hilo 2">
+        <img src="imagenes/hilo3.jpeg" id="img-2" data-index="2" class="miniatura" alt="Hilo 3">
+        <img src="imagenes/hilo4.jpeg" id="img-3" data-index="3" class="miniatura" alt="Hilo 4">
+      </div>
+
+      <!-- Modal grande -->
+      <div class="modal">
+        <span class="close">x</span>
+        <img src="imagenes/hilo1.jpeg" alt="Imagen Modal" class="image-modal">
+        <div class="modal-nav">
+          <button id="prev"> &lt; Anterior </button>
+          <button id="next"> Siguiente &gt; </button>
+        </div>
+      </div>
+
+      <!-- Formulario en línea -->
+      <form id="formRegistro" class="formulario-flex">
+        <div class="campo-formulario">
+          <label for="codigo">Código:</label>
+          <input type="text" id="codigo" placeholder="Código color" required>
+        </div>
+        <div class="campo-formulario">
+          <label for="cantidad">Cantidad:</label>
+          <input type="text" id="cantidad" placeholder="Cantidad requerida" required>
+        </div>
+      </form>
+
+      <!-- Botón principal -->
+      <div class="botonera">
+        <button type="button" id="btnRegistrar" class="btn">Registrar</button>
+      </div>
+
+      <!-- Resumen de resultados -->
+      <div id="resumen">
+        <h3>✔ Códigos con stock suficiente</h3>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Resultado</th>
+            </tr>
+          </thead>
+          <tbody id="tablaCheck"></tbody>
+        </table>
+
+        <h3>❌ Códigos sin stock suficiente</h3>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Solicitado</th>
+              <th>Disponible</th>
+              <th>Faltante</th>
+              <th>Resultado</th>
+            </tr>
+          </thead>
+          <tbody id="tablaCross"></tbody>
+        </table>
+      </div>
+
+      <!-- Costos -->
+      <div id="costos" style="margin-top: 20px;">
+        <p><strong>Costo total del proyecto:</strong> <span id="costoTotal">-</span></p>
+        <p><strong>Costo de hilos a comprar:</strong> <span id="costoFaltante">-</span></p>
+      </div>
+
+      <!-- Vista previa de hilo dinámico -->
+      <div id="preview-hilos" style="text-align: center; margin: 20px 0;"></div>
+
+      <!-- Exportar y Reestablecer -->
+      <div class="botonera">
+        <button id="btnExportar" class="btn">Exportar resultados a JSON</button>
+        <button id="btnReestablecer" class="btn">Reestablecer</button>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- jQuery + Script -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="inventario.js"></script>
+</body>
+</html>
