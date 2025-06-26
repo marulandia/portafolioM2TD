@@ -55,7 +55,7 @@ document.getElementById("verificarInventario").addEventListener("click", async (
   document.getElementById("sinStock").innerHTML = "";
 
   try {
-    const res = await fetch("src/inventario_hilos_dmc.json");
+    const res = await fetch("inventario_hilos_dmc.json");
     const inventario = await res.json();
 
     const filas = document.querySelectorAll(".tabla-patrones tbody tr");
@@ -71,13 +71,13 @@ document.getElementById("verificarInventario").addEventListener("click", async (
 
         if (disponible >= solicitado) {
           document.getElementById("stockSuficiente").innerHTML += 
-            `<p class="text-success">Hilo ${codigo}: OK (${disponible} disponibles)</p>`;
+            `<p class="text-success"><span class="text-dark">Hilo ${codigo}: ${disponible} disponibles</p>`;
         } else if (disponible > 0) {
           document.getElementById("stockInsuficiente").innerHTML += 
-            `<p class="text-warning">Hilo ${codigo}: Solo ${disponible} disponibles, faltan ${faltante}</p>`;
+            `<p class="text-warning"><span class="text-dark">Hilo ${codigo}: ${disponible} disponibles, faltan ${faltante}</p>`;
         } else {
           document.getElementById("sinStock").innerHTML += 
-            `<p class="text-danger">Hilo ${codigo}: Sin stock disponible</p>`;
+            `<p class="text-danger"><span class="text-dark">Hilo ${codigo}: Sin stock disponible</p>`;
         }
       } else {
         document.getElementById("sinStock").innerHTML += 
@@ -90,6 +90,22 @@ document.getElementById("verificarInventario").addEventListener("click", async (
     console.error(error);
   }
 });
+
+// Guardar hilos adicionados a mano
+document.getElementById("guardar-patron").addEventListener("click", function () {
+  const filas = document.querySelectorAll(".tabla-patrones tbody tr");
+  const datos = [];
+
+  filas.forEach(fila => {
+    const codigo = fila.children[0].textContent.trim();
+    const cantidad = fila.children[1].textContent.trim();
+    datos.push({ codigo, cantidad });
+  });
+
+  localStorage.setItem("patronGuardado", JSON.stringify(datos));
+  alert("✅ Lista de hilos guardada.");
+});
+
 
 // ✅ Confirmar uso de hilos y restar del inventario
 document.getElementById("confirmar-hilos").addEventListener("click", function () {
@@ -120,4 +136,24 @@ document.getElementById("confirmar-hilos").addEventListener("click", function ()
   }
 
   console.log("Inventario actualizado:", inventarioOriginal);
+});
+
+window.addEventListener("DOMContentLoaded", function () {
+  const guardado = localStorage.getItem("patronGuardado");
+  if (guardado) {
+    const datos = JSON.parse(guardado);
+    const tbody = document.querySelector(".tabla-patrones tbody");
+    tbody.innerHTML = ""; // Limpia antes de insertar
+
+    datos.forEach(item => {
+      const fila = document.createElement("tr");
+      fila.innerHTML = `
+        <td class="text-center">${item.codigo}</td>
+        <td class="text-center">${item.cantidad}</td>
+        <td class="d-flex justify-content-center align-items-center">
+          <button class="btn btn-outline-ghost btn-sm eliminar-fila">❌</button>
+        </td>`;
+      tbody.appendChild(fila);
+    });
+  }
 });
