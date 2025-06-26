@@ -75,3 +75,41 @@ document.getElementById("verificarInventario").addEventListener("click", async (
     console.error(error);
   }
 });
+
+// Asume que inventario_hilos_dmc_con_colores.json ya fue cargado como inventarioOriginal
+let inventarioOriginal = [];
+
+fetch('inventario_hilos_dmc.json')
+  .then(res => res.json())
+  .then(data => inventarioOriginal = data);
+
+// Evento: Confirmar hilos del patrón
+document.getElementById("confirmar-hilos").addEventListener("click", function () {
+  const filas = document.querySelectorAll(".tabla-patrones tbody tr");
+  let errores = [];
+
+  filas.forEach(fila => {
+    const codigo = fila.children[0].textContent.trim();
+    const cantidad = parseInt(fila.children[1].textContent.trim());
+
+    const hilo = inventarioOriginal.find(h => h.codigo_color.toString() === codigo);
+
+    if (hilo) {
+      if (hilo.Cantidad >= cantidad) {
+        hilo.Cantidad -= cantidad;
+      } else {
+        errores.push(`No hay suficiente stock para el hilo ${codigo}`);
+      }
+    } else {
+      errores.push(`El hilo ${codigo} no se encuentra en el inventario.`);
+    }
+  });
+
+  if (errores.length > 0) {
+    alert("Errores:\n" + errores.join("\n"));
+  } else {
+    alert("✅ Hilos confirmados y descontados del inventario.");
+  }
+
+  console.log("Inventario actualizado:", inventarioOriginal);
+});
