@@ -4,7 +4,7 @@ let revisiones = []; // Guarda las revisiones ingresadas por el usuario
 const PRECIO_POR_HILO = 960; // Precio fijo de cada hilo
 
 // === CARGA DE INVENTARIO DESDE JSON ===
-fetch('inventario_hilos_dmc.json')
+fetch('src/inventario_hilos_dmc.json')
   .then(response => response.json())
   .then(data => {
     inventarioOriginal = data; // Se almacena el inventario completo
@@ -86,11 +86,14 @@ function limpiarResumenDeCodigo(codigo) {
   });
 }
 
+// === ACTUALIZAR RESUMEN DE STOCK ===
 function actualizarResumenYCosto() {
-  const tablaCheck = document.getElementById("tablaCheck");
-  const tablaCross = document.getElementById("tablaCross");
-  tablaCheck.innerHTML = "";
-  tablaCross.innerHTML = "";
+  const tablaSuficiente = document.getElementById("tablaSuficiente");
+  const tablaInsuficiente = document.getElementById("tablaInsuficiente");
+  const tablaSinStock = document.getElementById("tablaSinStock");
+  tablaSuficiente.innerHTML = "";
+  tablaInsuficiente.innerHTML = "";
+  tablaSinStock.innerHTML = "";
 
   let totalSolicitado = 0;
   let totalFaltante = 0;
@@ -110,19 +113,21 @@ function actualizarResumenYCosto() {
 
       const nuevaFila = document.createElement("tr");
 
-      limpiarResumenDeCodigo(codigoFila);
-
-      if (resultado === "✔") {
+      if (resultado === "✅") {
         nuevaFila.innerHTML = `<td>${codigoFila}</td><td style="color: green;">✔</td>`;
-        tablaCheck.appendChild(nuevaFila);
+        tablaSuficiente.appendChild(nuevaFila);
       } else if (resultado === "❌") {
         nuevaFila.innerHTML = `
           <td>${codigoFila}</td>
           <td>${revisado.cantidad}</td>
           <td>${disponible}</td>
           <td>${faltante.toFixed(2)}</td>
-          <td style="color:red;">❌</td>`;
-        tablaCross.appendChild(nuevaFila);
+          <td style="color:red;">⚠️</td>`;
+        if (disponible === 0) {
+          tablaSinStock.appendChild(nuevaFila);
+        } else {
+          tablaInsuficiente.appendChild(nuevaFila);
+        }
       }
     }
   });
@@ -148,7 +153,7 @@ document.getElementById("btnRegistrar").addEventListener("click", function () {
     if (codigoFila === codigo) {
       encontrado = true;
       revisiones.push({ codigo: codigoFila, cantidad });
-      resultadoCelda.textContent = cantidad <= cantidadDisponible ? "✔" : "❌";
+      resultadoCelda.textContent = cantidad <= cantidadDisponible ? "✅" : "❌";
       resultadoCelda.style.color = cantidad <= cantidadDisponible ? "green" : "red";
     }
   });
@@ -244,7 +249,24 @@ document.getElementById("btnReestablecer").addEventListener("click", function ()
 const gruposColores = {
   G1: ["B5200", "Blanc", "3865"],
   G2: ["Ecru", "822", "3033"],
-  // ... (otros grupos definidos anteriormente)
+  G3: ["761", "760", "3712", "3328", "347", "353", "352", "351", "350", "349", "817", "816", "815", "777", "666", "321", "304", "498", "815", "814", "894", "893", "892", "891", "956", "957", "309"],
+  G4: ["666", "321", "817", "816", "815", "814", "777", "815", "814", "777", "815", "814", "777", "602", "601", "600", "3685", "3687", "3689", "3806"],
+  G5: ["3708", "718", "917", "915", "913", "911", "910", "909", "3812", "912", "911", "910", "909"],
+  G6: ["3770", "3824", "3341", "3340", "608", "606", "951", "3853", "3854", "3855", "977", "976", "3826", "3827", "712", "3823", "3856"],
+  G7: ["727", "726", "725", "744", "743", "742", "741", "740", "972", "970", "971", "3820", "3852", "3851", "3821", "307", "973"],
+  G8: ["3348", "3347", "3346", "3345", "3346", "3347", "3348", "3819", "3818", "3817", "3816", "3815", "3814", "469", "470", "471", "472", "907", "906", "905", "904", "903", "472", "471", "470", "469"],
+  G9: ["503", "502", "501", "500", "501", "502", "503", "504", "959", "958", "3811", "3810", "3809", "3808"],
+  G10: ["3846", "3845", "3844", "3843", "3842", "3841", "3840", "3839", "3838", "3844", "3845", "3846", "992", "993", "3811"],
+  G11: ["775", "3841", "3325", "3755", "3840", "3839", "3841", "3842", "775", "996", "995", "3843", "3844", "3845", "3846"],
+  G12: ["312", "322", "336", "791", "797", "820", "823", "939", "995", "996"],
+  G13: ["930", "931", "932", "3750", "3752", "3753", "312", "311", "310"],
+  G14: ["208", "209", "210", "211", "3837", "3838", "3839", "3840"],
+  G15: ["550", "552", "553", "554", "3835", "3836", "3837", "3838"],
+  G16: ["301", "400", "433", "434", "435", "436", "437", "738", "739", "740", "741", "742", "743", "744"],
+  G17: ["762", "415", "318", "317", "413", "414", "3799", "310", "535", "3031", "3032", "3033"],
+  G18: ["310", "3799", "3371"],
+  G19: ["4075", "4170", "4180", "4250", "4255", "4260", "4265", "4270", "4280", "4285"],
+  G20: ["E168", "E3852", "E3849", "E3821", "E3822", "E3856", "E310", "E317"]
 };
 
 let filtrosActivos = [];
