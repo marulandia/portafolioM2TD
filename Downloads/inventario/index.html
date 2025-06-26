@@ -98,32 +98,51 @@
       </div>
 
       <!-- Sección de resumen de stock -->
-      <div id="resumen">
-        <h3>✔ Códigos con stock suficiente</h3>
-        <table border="1">
-          <thead>
-            <tr>
-              <th>Código</th>
-              <th>Resultado</th>
-            </tr>
-          </thead>
-          <tbody id="tablaCheck"></tbody> <!-- Códigos con stock OK -->
-        </table>
+<div id="resumen" class="mt-5">
 
-        <h3>❌ Códigos sin stock suficiente</h3>
-        <table border="1">
-          <thead>
-            <tr>
-              <th>Código</th>
-              <th>Solicitado</th>
-              <th>Disponible</th>
-              <th>Faltante</th>
-              <th>Resultado</th>
-            </tr>
-          </thead>
-          <tbody id="tablaCross"></tbody> <!-- Códigos con faltante -->
-        </table>
-      </div>
+  <!-- STOCK SUFICIENTE -->
+  <h3 class="text-success">✔ Códigos con stock suficiente</h3>
+  <table class="table table-bordered">
+    <thead class="table-success">
+      <tr>
+        <th>Código</th>
+        <th>Resultado</th>
+      </tr>
+    </thead>
+    <tbody id="tablaSuficiente"></tbody>
+  </table>
+
+  <!-- STOCK INSUFICIENTE -->
+  <h3 class="text-warning">⚠️ Códigos con stock insuficiente</h3>
+  <table class="table table-bordered">
+    <thead class="table-warning">
+      <tr>
+        <th>Código</th>
+        <th>Solicitado</th>
+        <th>Disponible</th>
+        <th>Faltante</th>
+        <th>Resultado</th>
+      </tr>
+    </thead>
+    <tbody id="tablaInsuficiente"></tbody>
+  </table>
+
+  <!-- SIN STOCK -->
+  <h3 class="text-danger">❌ Códigos sin stock</h3>
+  <table class="table table-bordered">
+    <thead class="table-danger">
+      <tr>
+        <th>Código</th>
+        <th>Solicitado</th>
+        <th>Disponible</th>
+        <th>Faltante</th>
+        <th>Resultado</th>
+      </tr>
+    </thead>
+    <tbody id="tablaSinStock"></tbody>
+  </table>
+
+</div>
 
       <!-- Visualización de costos calculados -->
       <div id="costos" style="margin-top: 20px;">

@@ -80,17 +80,4 @@ h3 {
   font-size: 14px;
 }
 
-.btn-eliminar {
-  background-color: white;        /* fondo blanco */
-  color: red;                     /* color del ícono */
-  border: 2px solid red;          /* borde rojo */
-  border-radius: 6px;             /* esquinas redondeadas */
-  padding: 4px 10px;
-  font-size: 16px;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
-}
 
-.btn-eliminar:hover {
-  background-color: #ffe5e5;      /* fondo rosado al pasar el mouse */
-}

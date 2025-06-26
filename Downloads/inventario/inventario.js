@@ -86,11 +86,14 @@ function limpiarResumenDeCodigo(codigo) {
   });
 }
 
+// === ACTUALIZAR RESUMEN DE STOCK ===
 function actualizarResumenYCosto() {
-  const tablaCheck = document.getElementById("tablaCheck");
-  const tablaCross = document.getElementById("tablaCross");
-  tablaCheck.innerHTML = "";
-  tablaCross.innerHTML = "";
+  const tablaSuficiente = document.getElementById("tablaSuficiente");
+  const tablaInsuficiente = document.getElementById("tablaInsuficiente");
+  const tablaSinStock = document.getElementById("tablaSinStock");
+  tablaSuficiente.innerHTML = "";
+  tablaInsuficiente.innerHTML = "";
+  tablaSinStock.innerHTML = "";
 
   let totalSolicitado = 0;
   let totalFaltante = 0;
@@ -110,11 +113,9 @@ function actualizarResumenYCosto() {
 
       const nuevaFila = document.createElement("tr");
 
-      limpiarResumenDeCodigo(codigoFila);
-
       if (resultado === "✔") {
         nuevaFila.innerHTML = `<td>${codigoFila}</td><td style="color: green;">✔</td>`;
-        tablaCheck.appendChild(nuevaFila);
+        tablaSuficiente.appendChild(nuevaFila);
       } else if (resultado === "❌") {
         nuevaFila.innerHTML = `
           <td>${codigoFila}</td>
@@ -122,7 +123,11 @@ function actualizarResumenYCosto() {
           <td>${disponible}</td>
           <td>${faltante.toFixed(2)}</td>
           <td style="color:red;">❌</td>`;
-        tablaCross.appendChild(nuevaFila);
+        if (disponible === 0) {
+          tablaSinStock.appendChild(nuevaFila);
+        } else {
+          tablaInsuficiente.appendChild(nuevaFila);
+        }
       }
     }
   });
