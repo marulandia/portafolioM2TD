@@ -80,4 +80,15 @@ h3 {
   font-size: 14px;
 }
 
+.zoom-hover {
+  transition: transform 0.3s ease;
+  cursor: zoom-in;
+}
+
+.zoom-hover:hover {
+  transform: scale(2.0);
+  z-index: 10;
+  position: relative;
+}
+
 
