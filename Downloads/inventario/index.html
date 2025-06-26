@@ -2,23 +2,26 @@
 <html lang="es"> <!-- Documento en idioma español -->
 <head>
   <meta charset="UTF-8"> <!-- Configura el juego de caracteres como UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Viewport para diseño responsivo en móviles-->
   <title>Inventario de Hilos DMC</title> <!-- Título que aparece en la pestaña del navegador -->
   <link rel="stylesheet" href="style.css"> <!-- Enlaza el archivo de estilos CSS -->
 </head>
 
 <body>
 <div class="contenedor-central"> <!-- Contenedor principal centrado -->
-
   <h1 style="text-align:center;">Inventario de Hilos DMC</h1> <!-- Título centrado -->
-
   <div id="hilos"> <!-- Contenedor general para el inventario y el registro -->
 
-    <!-- Sección de Inventario -->
-    <section id="inventario">
+    <!-- Sección de inventario -->
+    <section id="inventario"> <!-- aporta la información semántica de la estructura del contenido -->
 
       <!-- Botonera de filtros por grupo de colores -->
-      <div id="filtros" class="botonera-grupo">
-        <!-- Cada botón tiene un atributo data-grupo con su categoría -->
+      <div id="filtros" class="botonera-grupo"> <!-- div es el contenedor de los botones -->
+        <!-- Cada botón tiene un atributo data-grupo con su categoría. 
+        El atributo data-grupo será usado por JavaScript para identificar qué filtro aplicar 
+        La clase btn-filtro será estilizada en CSS 
+        Las clases permiten identificar y agrupar elementos para aplicarles estilos específicos en CSS 
+        o manipularlos fácilmente con JS-->
         <button data-grupo="todos" id="mostrar-todos" class="btn">Mostrar Todos</button>
         <button data-grupo="G1" class="btn-filtro">Rojo</button>
         <button data-grupo="G2" class="btn-filtro">Rosados</button>
@@ -55,13 +58,16 @@
       </table>
     </section>
 
-    <!-- Sección de Registro -->
+    <!-- Sección de registro -->
     <section id="registro">
       <h2>Buscador de hilos</h2>
       <a href="src/patrones.html">SELECCIONA PATRONES</a>
 
 
-      <!-- Galería de imágenes en miniatura (con modal ampliable) -->
+      <!-- Galería de imágenes en miniatura (con modal ampliable) 
+       Las clases galeria, miniatura, modal serán estilizadas en CSS
+       Los eventos de los botones serán manejados por JavaScript
+       Los IDs codigo y cantidad serán usados por JS para obtener valores. -->
       <div class="galeria" id="galeria-hilos">
         <!-- Cada imagen tiene ID único e índice para navegación -->
         <img src="imagenes/hilo1.jpeg" id="img-0" data-index="0" class="miniatura" alt="Hilo 1">
@@ -100,8 +106,8 @@
       <!-- Sección de resumen de stock -->
 <div id="resumen" class="mt-5">
 
-  <!-- STOCK SUFICIENTE -->
-  <h3 class="text-success">✔ Códigos con stock suficiente</h3>
+  <!-- Tabla para cuando es STOCK SUFICIENTE -->
+  <h3 class="text-success">✅ Códigos con stock suficiente</h3>
   <table class="table table-bordered">
     <thead class="table-success">
       <tr>
@@ -112,7 +118,7 @@
     <tbody id="tablaSuficiente"></tbody>
   </table>
 
-  <!-- STOCK INSUFICIENTE -->
+  <!-- Tabla para cuando es STOCK INSUFICIENTE -->
   <h3 class="text-warning">⚠️ Códigos con stock insuficiente</h3>
   <table class="table table-bordered">
     <thead class="table-warning">
@@ -127,7 +133,7 @@
     <tbody id="tablaInsuficiente"></tbody>
   </table>
 
-  <!-- SIN STOCK -->
+  <!-- Tabla para cuando es SIN STOCK -->
   <h3 class="text-danger">❌ Códigos sin stock</h3>
   <table class="table table-bordered">
     <thead class="table-danger">
@@ -162,8 +168,8 @@
   </div>
 </div>
 
-<!-- jQuery y script personalizado -->
+<!-- jQuery y script personalizado JS -->
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script> <!-- Librería jQuery desde CDN -->
-<script src="inventario.js"></script> <!-- Script propio que maneja lógica -->
+<script src="inventario.js"></script> <!-- Script propio que maneja lógica y quee stá en la carpeta -->
 </body>
 </html>

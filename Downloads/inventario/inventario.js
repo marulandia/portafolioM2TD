@@ -113,7 +113,7 @@ function actualizarResumenYCosto() {
 
       const nuevaFila = document.createElement("tr");
 
-      if (resultado === "✔") {
+      if (resultado === "✅") {
         nuevaFila.innerHTML = `<td>${codigoFila}</td><td style="color: green;">✔</td>`;
         tablaSuficiente.appendChild(nuevaFila);
       } else if (resultado === "❌") {
@@ -122,7 +122,7 @@ function actualizarResumenYCosto() {
           <td>${revisado.cantidad}</td>
           <td>${disponible}</td>
           <td>${faltante.toFixed(2)}</td>
-          <td style="color:red;">❌</td>`;
+          <td style="color:red;">⚠️</td>`;
         if (disponible === 0) {
           tablaSinStock.appendChild(nuevaFila);
         } else {
@@ -153,7 +153,7 @@ document.getElementById("btnRegistrar").addEventListener("click", function () {
     if (codigoFila === codigo) {
       encontrado = true;
       revisiones.push({ codigo: codigoFila, cantidad });
-      resultadoCelda.textContent = cantidad <= cantidadDisponible ? "✔" : "❌";
+      resultadoCelda.textContent = cantidad <= cantidadDisponible ? "✅" : "❌";
       resultadoCelda.style.color = cantidad <= cantidadDisponible ? "green" : "red";
     }
   });
