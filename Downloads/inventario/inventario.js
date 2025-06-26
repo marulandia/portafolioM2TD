@@ -4,7 +4,7 @@ let revisiones = []; // Guarda las revisiones ingresadas por el usuario
 const PRECIO_POR_HILO = 960; // Precio fijo de cada hilo
 
 // === CARGA DE INVENTARIO DESDE JSON ===
-fetch('inventario_hilos_dmc.json')
+fetch('src/inventario_hilos_dmc.json')
   .then(response => response.json())
   .then(data => {
     inventarioOriginal = data; // Se almacena el inventario completo

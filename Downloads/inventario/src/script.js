@@ -35,3 +35,43 @@ document.addEventListener("click", function (e) {
     if (fila) fila.remove();
   }
 });
+
+
+document.getElementById("verificarInventario").addEventListener("click", async () => {
+  const resultadoDiv = document.getElementById("resultadoInventario");
+  resultadoDiv.innerHTML = "Cargando...";
+
+  try {
+    // Cargar inventario desde JSON
+    const res = await fetch("inventario_hilos_dmc.json");
+    const inventario = await res.json();
+
+    // Leer la tabla de patrones
+    const filas = document.querySelectorAll(".tabla-patrones tbody tr");
+    let resumen = "";
+
+    filas.forEach(fila => {
+      const codigo = fila.children[0].textContent.trim();
+      const requerido = parseInt(fila.children[1].textContent.trim(), 10);
+
+      // Buscar si existe el hilo en el inventario
+      const encontrado = inventario.find(h => h.codigo_color === codigo);
+
+      if (encontrado) {
+        const disponible = parseInt(encontrado.Cantidad, 10);
+        if (disponible >= requerido) {
+          resumen += `<p>✅ Hilo ${codigo}: OK (${disponible} disponibles)</p>`;
+        } else {
+          resumen += `<p>⚠️ Hilo ${codigo}: Solo ${disponible} disponibles, faltan ${requerido - disponible}</p>`;
+        }
+      } else {
+        resumen += `<p>❌ Hilo ${codigo}: No encontrado en inventario</p>`;
+      }
+    });
+
+    resultadoDiv.innerHTML = resumen;
+  } catch (error) {
+    resultadoDiv.innerHTML = "Error al cargar el inventario.";
+    console.error(error);
+  }
+});
