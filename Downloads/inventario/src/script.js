@@ -22,9 +22,11 @@ document.getElementById("agregarHilo").addEventListener("click", function () {
   // Crea fila con botón eliminar
   const fila = document.createElement("tr");
   fila.innerHTML = `
-    <td>${codigo}</td>
-    <td>${cantidad}</td>
-    <td><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td>
+    <td class="text-center">${codigo}</td>
+    <td class="text-center">${cantidad}</td>
+    <td class="d-flex justify-content-center align-items-center">
+    <button class="btn btn-outline-ghost btn-sm eliminar-fila">❌</button>
+  </td>
   `;
   tabla.appendChild(fila);
 
@@ -47,49 +49,44 @@ document.addEventListener("click", function (e) {
 
 // ✅ Verificar disponibilidad de hilos
 document.getElementById("verificarInventario").addEventListener("click", async () => {
-  const resultadoDiv = document.getElementById("resultadoInventario");
-  resultadoDiv.innerHTML = "Cargando...";
+  // Limpia resultados previos
+  document.getElementById("stockSuficiente").innerHTML = "";
+  document.getElementById("stockInsuficiente").innerHTML = "";
+  document.getElementById("sinStock").innerHTML = "";
 
   try {
-    const res = await fetch("inventario_hilos_dmc.json");
+    const res = await fetch("src/inventario_hilos_dmc.json");
     const inventario = await res.json();
 
     const filas = document.querySelectorAll(".tabla-patrones tbody tr");
 
-    let disponiblesHTML = "";
-    let noDisponiblesHTML = "";
-
     filas.forEach(fila => {
       const codigo = fila.children[0].textContent.trim();
-      const requerido = parseInt(fila.children[1].textContent.trim(), 10);
+      const solicitado = parseInt(fila.children[1].textContent.trim(), 10);
       const encontrado = inventario.find(h => h.codigo_color === codigo);
 
       if (encontrado) {
         const disponible = parseInt(encontrado.Cantidad, 10);
-        if (disponible >= requerido) {
-          disponiblesHTML += `<p class="text-success"> Hilo ${codigo}: OK (${disponible} disponibles)</p>`;
+        const faltante = solicitado - disponible;
+
+        if (disponible >= solicitado) {
+          document.getElementById("stockSuficiente").innerHTML += 
+            `<p class="text-success">Hilo ${codigo}: OK (${disponible} disponibles)</p>`;
+        } else if (disponible > 0) {
+          document.getElementById("stockInsuficiente").innerHTML += 
+            `<p class="text-warning">Hilo ${codigo}: Solo ${disponible} disponibles, faltan ${faltante}</p>`;
         } else {
-          noDisponiblesHTML += `<p class="text-warning"> Hilo ${codigo}: Solo ${disponible} disponibles, faltan ${requerido - disponible}</p>`;
+          document.getElementById("sinStock").innerHTML += 
+            `<p class="text-danger">Hilo ${codigo}: Sin stock disponible</p>`;
         }
       } else {
-        noDisponiblesHTML += `<p class="text-danger">❌ Hilo ${codigo}: No encontrado en inventario</p>`;
+        document.getElementById("sinStock").innerHTML += 
+          `<p class="text-danger">Hilo ${codigo}: No encontrado en inventario</p>`;
       }
     });
 
-    resultadoDiv.innerHTML = `
-      <div class="row">
-        <div class="col-md-6">
-          <h5>✅ Con stock suficiente</h5>
-          ${disponiblesHTML || "<p class='text-muted'>Ninguno</p>"}
-        </div>
-        <div class="col-md-6">
-          <h5>⚠️ Con problemas de stock</h5>
-          ${noDisponiblesHTML || "<p class='text-muted'>Ninguno</p>"}
-        </div>
-      </div>
-    `;
   } catch (error) {
-    resultadoDiv.innerHTML = `<p class="text-danger">Error al cargar el inventario.</p>`;
+    document.getElementById("resultadoInventario").innerHTML = "Error al cargar el inventario.";
     console.error(error);
   }
 });
