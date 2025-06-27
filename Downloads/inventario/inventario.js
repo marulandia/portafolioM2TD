@@ -388,3 +388,34 @@ $(document).ready(function () {
     });
   }
 });
+
+document.getElementById("confirmarResta").addEventListener("click", () => {
+  const codigo = document.getElementById("codigoRestar").value.trim();
+  const cantidad = parseInt(document.getElementById("cantidadRestar").value.trim(), 10);
+
+  if (!codigo || isNaN(cantidad) || cantidad < 1) {
+    alert("Por favor, ingresa un código válido y una cantidad mayor a cero.");
+    return;
+  }
+
+  const hilo = inventarioOriginal.find(h => h.codigo_color === codigo);
+  if (!hilo) {
+    alert(`❌ Hilo ${codigo} no encontrado en el inventario.`);
+    return;
+  }
+
+  if (hilo.Cantidad < cantidad) {
+    alert(`⚠️ No hay suficiente stock. Solo hay ${hilo.Cantidad} unidades disponibles.`);
+    return;
+  }
+
+  hilo.Cantidad -= cantidad;
+  localStorage.setItem("inventarioActual", JSON.stringify(inventarioOriginal));
+
+  alert(`✅ Se descontaron ${cantidad} unidades del hilo ${codigo}.`);
+
+  const modal = bootstrap.Modal.getInstance(document.getElementById("modalRestarInventario"));
+  if (modal) modal.hide();
+
+  document.getElementById("form-restar-inventario").reset();
+});
