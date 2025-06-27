@@ -5,94 +5,134 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Patrones con hilos DMC</title>
 
-  <!-- Bootstrap CSS 5 -->
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body class="bg-light">
 
   <section class="container my-4" id="patrones">
     <h2 class="text-center mb-4">Lista de patrones con hilos DMC</h2>
 
-    <!-- Caja flexible: imagen a la izquierda, tabla a la derecha -->
-    <div class="row align-items-start g-4">
-      
-      <!-- Imagen del patrón -->
-      <div class="col-md-6 text-center">
-        <h4 class="text-center mb-3">1 - Pensamiento morado</h4>
-        <img src="imagenes/pensamiento morado.png" alt="Patrón Pensamiento morado" class="img-fluid rounded shadow zoom-hover">
-             <div>
-        <a href="documentos/patron_pensamiento.pdf" download class="btn btn-primary mt-3">
-        Descargar patrón en PDF</a></div>
+    <div id="carruselPatrones" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Patrón 1 -->
+        <div class="carousel-item active">
+          <div class="row align-items-start g-4">
+            <div class="col-md-6 text-center">
+              <h4 class="mb-3">1 - Pensamiento morado</h4>
+              <img src="imagenes/pensamiento morado.png" class="img-fluid rounded shadow" alt="Pensamiento morado">
+              <div>
+                <a href="documentos/patron_pensamiento.pdf" download class="btn btn-primary mt-3">Descargar patrón en PDF</a>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <table class="table table-bordered tabla-patrones">
+                <thead class="table-secondary">
+                  <tr>
+                    <th class="text-center">Código hilo</th>
+                    <th class="text-center">Cantidad</th>
+                    <th class="text-center">Eliminar</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td class="text-center">209</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">210</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">327</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">3345</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">3347</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">3776</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">3837</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">3852</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">402</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">934</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">945</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">B5200</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                </tbody>
+              </table>
+              <div class="d-flex gap-2">
+                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalFormulario">Agregar hilos</button>
+                <button id="guardar-patron" class="btn btn-primary">Guardar nueva lista</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Patrón 2 -->
+        <div class="carousel-item">
+          <div class="row align-items-start g-4">
+            <div class="col-md-6 text-center">
+              <h4 class="mb-3">2 - Géranium rouge</h4>
+              <img src="imagenes/Géranium rouge.png" class="img-fluid rounded shadow" alt="Géranium rouge">
+              <div>
+                <a href="documentos/patron_pensamiento.pdf" download class="btn btn-primary mt-3">Descargar patrón en PDF</a>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <table class="table table-bordered tabla-patrones">
+                <thead class="table-secondary">
+                  <tr>
+                    <th class="text-center">Código hilo</th>
+                    <th class="text-center">Cantidad</th>
+                    <th class="text-center">Eliminar</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td class="text-center">209</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">210</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">327</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">3345</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+                  <tr><td class="text-center">3347</td><td class="text-center">1</td><td class="text-center"><button class="btn btn-outline-danger btn-sm eliminar-fila">✖</button></td></tr>
+
+                </tbody>
+              </table>
+              <div class="d-flex gap-2">
+                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalFormulario">Agregar hilos</button>
+                <button id="guardar-patron" class="btn btn-primary">Guardar nueva lista</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
 
-      <!-- Información y tabla -->
-      <div class="col-md-6">
-
-        <!-- Tabla de hilos -->
-    <div class="col-md-6"></div>
-        <table class="table table-bordered tabla-patrones">
-          <thead class="table-secondary">
-            <tr>
-              <th class="text-center">Código hilo</th>
-              <th class="text-center">Cantidad</th>
-              <th class="text-center">Eliminar</th> 
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td class="text-center">209</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-            <tr><td class="text-center">210</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-            <tr><td class="text-center">327</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-            <tr><td class="text-center">3345</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-            <tr><td class="text-center">3347</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-            <tr><td class="text-center">3776</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-            <tr><td class="text-center">3837</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-            <tr><td class="text-center">3852</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-            <tr><td class="text-center">402</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-            <tr><td class="text-center">934</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-            <tr><td class="text-center">945</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-            <tr><td class="text-center">B5200</td><td class="text-center">1</td><td class="d-flex justify-content-center align-items-center"><button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button></td></tr>
-          </tbody>
-        </table>
-        
-
-        <!-- Botón para abrir modal -->
-        <div class="d-flex flex-column align-items-start">
-    <div>
-        <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#modalFormulario">
-          Agregar hilos</button>
-        <button id="guardar-patron" class="btn btn-primary mt-3">Guardar nueva lista</button>
-      </div>
-      </div>
-</div>
-
-<button id="verificarInventario" class="btn btn-primary mt-3">Verificar en inventario</button>
-
-<!-- Resumen visual del inventario -->
-<div class="row mt-4" id="resultadoInventario">
-  <div class="col-md-4">
-    <h5 class="text-success">✅ Con stock suficiente</h5>
-    <div id="stockSuficiente"></div>
-  </div>
-
-  <div class="col-md-4">
-    <h5 class="text-warning">⚠️ Con stock insuficiente</h5>
-    <div id="stockInsuficiente"></div>
-  </div>
-
-  <div class="col-md-4">
-    <h5 class="text-danger">❌ Sin stock</h5>
-    <div id="sinStock"></div>
-  </div>
-</div>
-
-
-      <button id="confirmar-hilos" class="btn btn-primary mt-3">Confirmar hilos</button>
-
+      <!-- Flechas -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#carruselPatrones" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carruselPatrones" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
     </div>
+
+    <!-- Botones externos -->
+    <div class="text-center my-4">
+      <button id="verificarInventario" class="btn btn-success me-2">Verificar en inventario</button>
+      <button id="confirmar-hilos" class="btn btn-warning">Confirmar hilos</button>
+    </div>
+
+    <!-- Resultados de inventario -->
+    <div class="row mt-4" id="resultadoInventario">
+      <div class="col-md-4">
+        <h5 class="text-success">✅ Con stock suficiente</h5>
+        <div id="stockSuficiente"></div>
+      </div>
+      <div class="col-md-4">
+        <h5 class="text-warning">⚠️ Con stock insuficiente</h5>
+        <div id="stockInsuficiente"></div>
+      </div>
+      <div class="col-md-4">
+        <h5 class="text-danger">❌ Sin stock</h5>
+        <div id="sinStock"></div>
+      </div>
+    </div>
+
   </section>
 
-  <!-- Modal Bootstrap para agregar hilos -->
+  <!-- Modal -->
   <div class="modal fade" id="modalFormulario" tabindex="-1" aria-labelledby="modalFormularioLabel" aria-hidden="true">
     <div class="modal-dialog">
       <div class="modal-content">
@@ -104,28 +144,24 @@
           <form id="form-agregar-hilo">
             <div class="mb-3">
               <label for="nuevoCodigo" class="form-label">Código</label>
-              <input type="text" class="form-control" id="nuevoCodigo" placeholder="Código hilo" required>
+              <input type="text" class="form-control" id="nuevoCodigo" required>
             </div>
             <div class="mb-3">
               <label for="nuevaCantidad" class="form-label">Cantidad</label>
-              <input type="number" class="form-control" id="nuevaCantidad" placeholder="Cantidad" min="1" required>
+              <input type="number" class="form-control" id="nuevaCantidad" min="1" required>
             </div>
           </form>
         </div>
         <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
-          <button type="button" class="btn btn-success" id="agregarHilo">Agregar</button>
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+          <button class="btn btn-success" id="agregarHilo">Agregar</button>
         </div>
       </div>
     </div>
   </div>
 
-
-
-  <!-- Bootstrap JS + Popper -->
+  <!-- Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-  <!-- jQuery + Script -->
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
   <script src="script.js"></script>
 
