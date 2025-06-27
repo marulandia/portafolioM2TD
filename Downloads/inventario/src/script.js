@@ -25,7 +25,7 @@ document.getElementById("agregarHilo").addEventListener("click", function () {
     <td class="text-center">${codigo}</td>
     <td class="text-center">${cantidad}</td>
     <td class="d-flex justify-content-center align-items-center">
-    <button class="btn btn-outline-ghost btn-sm eliminar-fila">❌</button>
+    <button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button>
   </td>
   `;
   tabla.appendChild(fila);
@@ -143,17 +143,21 @@ window.addEventListener("DOMContentLoaded", function () {
   if (guardado) {
     const datos = JSON.parse(guardado);
     const tbody = document.querySelector(".tabla-patrones tbody");
-    tbody.innerHTML = ""; // Limpia antes de insertar
 
+    // Recorre los guardados y los añade solo si no existen
     datos.forEach(item => {
-      const fila = document.createElement("tr");
-      fila.innerHTML = `
-        <td class="text-center">${item.codigo}</td>
-        <td class="text-center">${item.cantidad}</td>
-        <td class="d-flex justify-content-center align-items-center">
-          <button class="btn btn-outline-ghost btn-sm eliminar-fila">❌</button>
-        </td>`;
-      tbody.appendChild(fila);
+      const yaExiste = Array.from(tbody.children).some(tr => tr.children[0]?.textContent.trim() === item.codigo);
+      if (!yaExiste) {
+        const fila = document.createElement("tr");
+        fila.innerHTML = `
+          <td class="text-center">${item.codigo}</td>
+          <td class="text-center">${item.cantidad}</td>
+          <td class="d-flex justify-content-center align-items-center">
+            <button class="btn btn-outline-ghost btn-sm eliminar-fila">❌</button>
+          </td>`;
+        tbody.appendChild(fila);
+      }
     });
   }
 });
+

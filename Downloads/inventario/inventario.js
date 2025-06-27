@@ -113,22 +113,28 @@ function actualizarResumenYCosto() {
 
       const nuevaFila = document.createElement("tr");
 
-      if (resultado === "✅") {
-        nuevaFila.innerHTML = `<td>${codigoFila}</td><td style="color: green;">✔</td>`;
-        tablaSuficiente.appendChild(nuevaFila);
-      } else if (resultado === "❌") {
-        nuevaFila.innerHTML = `
-          <td>${codigoFila}</td>
-          <td>${revisado.cantidad}</td>
-          <td>${disponible}</td>
-          <td>${faltante.toFixed(2)}</td>
-          <td style="color:red;">⚠️</td>`;
-        if (disponible === 0) {
-          tablaSinStock.appendChild(nuevaFila);
-        } else {
-          tablaInsuficiente.appendChild(nuevaFila);
-        }
-      }
+if (resultado === "✅") {
+  nuevaFila.innerHTML = `<td>${codigoFila}</td><td style="color: green;">✔</td>`;
+  tablaSuficiente.appendChild(nuevaFila);
+} else if (resultado === "❌") {
+  // Verifica si hay algo de stock (insuficiente)
+  const icono = disponible === 0 ? "❌" : "⚠️";
+  const color = disponible === 0 ? "red" : "orange";
+  const mensaje = disponible === 0 ? "Sin stock" : "Stock insuficiente";
+
+  nuevaFila.innerHTML = `
+    <td>${codigoFila}</td>
+    <td>${revisado.cantidad}</td>
+    <td>${disponible}</td>
+    <td>${faltante.toFixed(2)}</td>
+    <td style="color:${color};" title="${mensaje}">${icono}</td>`;
+
+  if (disponible === 0) {
+    tablaSinStock.appendChild(nuevaFila);
+  } else {
+    tablaInsuficiente.appendChild(nuevaFila);
+  }
+}
     }
   });
 
