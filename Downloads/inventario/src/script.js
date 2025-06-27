@@ -16,30 +16,31 @@ document.getElementById("agregarHilo").addEventListener("click", function () {
     return;
   }
 
-  // Selecciona la tabla correcta
-  const tabla = document.querySelector(".tabla-patrones tbody");
+  const tabla = document.querySelector(".carousel-item.active .tabla-patrones tbody");
+  const hilo = inventarioOriginal.find(h => h.codigo_color === codigo);
+  const colorHex = hilo ? hilo.color : "#ffffff";
 
-  // Crea fila con botón eliminar
   const fila = document.createElement("tr");
   fila.innerHTML = `
     <td class="text-center">${codigo}</td>
+    <td class="text-center">
+      <span class="d-inline-block rounded-circle" style="width:20px; height:20px; background-color:${colorHex}; border: 1px solid #ccc;"></span>
+    </td>
     <td class="text-center">${cantidad}</td>
     <td class="d-flex justify-content-center align-items-center">
-    <button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button>
-  </td>
+      <button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button>
+    </td>
   `;
   tabla.appendChild(fila);
 
-  // Limpia inputs
   document.getElementById("nuevoCodigo").value = "";
   document.getElementById("nuevaCantidad").value = "";
 
-  // Cierra modal si existe (opcional)
   const modal = bootstrap.Modal.getInstance(document.getElementById("modalFormulario"));
   if (modal) modal.hide();
 });
 
-// ✅ Delegado global para eliminar cualquier fila
+// ✅ Eliminar fila
 document.addEventListener("click", function (e) {
   if (e.target && e.target.classList.contains("eliminar-fila")) {
     const fila = e.target.closest("tr");
@@ -47,10 +48,9 @@ document.addEventListener("click", function (e) {
   }
 });
 
-// ✅ Verificar disponibilidad de hilos
+// ✅ Verificar inventario del patrón activo
 document.addEventListener("click", async (e) => {
   if (e.target && e.target.id === "verificarInventario") {
-    // Limpia resultados previos
     document.getElementById("stockSuficiente").innerHTML = "";
     document.getElementById("stockInsuficiente").innerHTML = "";
     document.getElementById("sinStock").innerHTML = "";
@@ -59,16 +59,14 @@ document.addEventListener("click", async (e) => {
       const res = await fetch("inventario_hilos_dmc.json");
       const inventario = await res.json();
 
-      // 🔍 Selecciona SOLO las filas del patrón activo
       const filas = document.querySelectorAll(".carousel-item.active .tabla-patrones tbody tr");
-
-      let yaVerificados = new Set();  // Evitar duplicados en filas
+      let yaVerificados = new Set();
 
       filas.forEach(fila => {
         const codigo = fila.children[0].textContent.trim();
-        const solicitado = parseInt(fila.children[1].textContent.trim(), 10);
+        const solicitado = parseInt(fila.children[2].textContent.trim(), 10); // columna 2 es cantidad
 
-        if (yaVerificados.has(codigo)) return; // No repite resultados
+        if (yaVerificados.has(codigo)) return;
         yaVerificados.add(codigo);
 
         const encontrado = inventario.find(h => h.codigo_color === codigo);
@@ -100,33 +98,32 @@ document.addEventListener("click", async (e) => {
   }
 });
 
-
-// Guardar hilos adicionados a mano
+// ✅ Guardar patrón en localStorage
 document.getElementById("guardar-patron").addEventListener("click", function () {
-  const filas = document.querySelectorAll(".tabla-patrones tbody tr");
+  const filas = document.querySelectorAll(".carousel-item.active .tabla-patrones tbody tr");
   const datos = [];
 
   filas.forEach(fila => {
     const codigo = fila.children[0].textContent.trim();
-    const cantidad = fila.children[1].textContent.trim();
+    const cantidad = fila.children[2].textContent.trim(); // columna 2 es cantidad
     datos.push({ codigo, cantidad });
   });
 
-  localStorage.setItem("patronGuardado", JSON.stringify(datos));
+  const activeIndex = [...document.querySelectorAll('.carousel-item')].findIndex(item => item.classList.contains('active'));
+  localStorage.setItem(`patronGuardado_${activeIndex}`, JSON.stringify(datos));
   alert("✅ Lista de hilos guardada.");
 });
 
-
-// ✅ Confirmar uso de hilos y restar del inventario
+// ✅ Confirmar uso de hilos y restar del inventario original
 document.getElementById("confirmar-hilos").addEventListener("click", function () {
-  const filas = document.querySelectorAll(".tabla-patrones tbody tr");
+  const filas = document.querySelectorAll(".carousel-item.active .tabla-patrones tbody tr");
   let errores = [];
 
   filas.forEach(fila => {
     const codigo = fila.children[0].textContent.trim();
-    const cantidad = parseInt(fila.children[1].textContent.trim());
+    const cantidad = parseInt(fila.children[2].textContent.trim(), 10);
 
-    const hilo = inventarioOriginal.find(h => h.codigo_color.toString() === codigo);
+    const hilo = inventarioOriginal.find(h => h.codigo_color === codigo);
 
     if (hilo) {
       if (hilo.Cantidad >= cantidad) {
@@ -148,26 +145,33 @@ document.getElementById("confirmar-hilos").addEventListener("click", function ()
   console.log("Inventario actualizado:", inventarioOriginal);
 });
 
+// ✅ Cargar desde localStorage al inicio
 window.addEventListener("DOMContentLoaded", function () {
-  const guardado = localStorage.getItem("patronGuardado");
-  if (guardado) {
-    const datos = JSON.parse(guardado);
-    const tbody = document.querySelector(".tabla-patrones tbody");
+  const carouseles = document.querySelectorAll(".carousel-item");
 
-    // Recorre los guardados y los añade solo si no existen
-    datos.forEach(item => {
-      const yaExiste = Array.from(tbody.children).some(tr => tr.children[0]?.textContent.trim() === item.codigo);
-      if (!yaExiste) {
-        const fila = document.createElement("tr");
-        fila.innerHTML = `
-          <td class="text-center">${item.codigo}</td>
-          <td class="text-center">${item.cantidad}</td>
-          <td class="d-flex justify-content-center align-items-center">
-            <button class="btn btn-outline-ghost btn-sm eliminar-fila">❌</button>
-          </td>`;
-        tbody.appendChild(fila);
-      }
-    });
-  }
+  carouseles.forEach((item, index) => {
+    const guardado = localStorage.getItem(`patronGuardado_${index}`);
+    if (guardado) {
+      const datos = JSON.parse(guardado);
+      const tbody = item.querySelector(".tabla-patrones tbody");
+
+      datos.forEach(hilo => {
+        const yaExiste = Array.from(tbody.children).some(tr => tr.children[0]?.textContent.trim() === hilo.codigo);
+        if (!yaExiste) {
+          const colorHex = inventarioOriginal.find(h => h.codigo_color === hilo.codigo)?.color || "#ffffff";
+          const fila = document.createElement("tr");
+          fila.innerHTML = `
+            <td class="text-center">${hilo.codigo}</td>
+            <td class="text-center">
+              <span class="d-inline-block rounded-circle" style="width:20px; height:20px; background-color:${colorHex}; border: 1px solid #ccc;"></span>
+            </td>
+            <td class="text-center">${hilo.cantidad}</td>
+            <td class="d-flex justify-content-center align-items-center">
+              <button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button>
+            </td>`;
+          tbody.appendChild(fila);
+        }
+      });
+    }
+  });
 });
-
