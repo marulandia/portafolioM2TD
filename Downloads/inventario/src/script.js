@@ -48,48 +48,58 @@ document.addEventListener("click", function (e) {
 });
 
 // ✅ Verificar disponibilidad de hilos
-document.getElementById("verificarInventario").addEventListener("click", async () => {
-  // Limpia resultados previos
-  document.getElementById("stockSuficiente").innerHTML = "";
-  document.getElementById("stockInsuficiente").innerHTML = "";
-  document.getElementById("sinStock").innerHTML = "";
+document.addEventListener("click", async (e) => {
+  if (e.target && e.target.id === "verificarInventario") {
+    // Limpia resultados previos
+    document.getElementById("stockSuficiente").innerHTML = "";
+    document.getElementById("stockInsuficiente").innerHTML = "";
+    document.getElementById("sinStock").innerHTML = "";
 
-  try {
-    const res = await fetch("inventario_hilos_dmc.json");
-    const inventario = await res.json();
+    try {
+      const res = await fetch("inventario_hilos_dmc.json");
+      const inventario = await res.json();
 
-    const filas = document.querySelectorAll(".tabla-patrones tbody tr");
+      // 🔍 Selecciona SOLO las filas del patrón activo
+      const filas = document.querySelectorAll(".carousel-item.active .tabla-patrones tbody tr");
 
-    filas.forEach(fila => {
-      const codigo = fila.children[0].textContent.trim();
-      const solicitado = parseInt(fila.children[1].textContent.trim(), 10);
-      const encontrado = inventario.find(h => h.codigo_color === codigo);
+      let yaVerificados = new Set();  // Evitar duplicados en filas
 
-      if (encontrado) {
-        const disponible = parseInt(encontrado.Cantidad, 10);
-        const faltante = solicitado - disponible;
+      filas.forEach(fila => {
+        const codigo = fila.children[0].textContent.trim();
+        const solicitado = parseInt(fila.children[1].textContent.trim(), 10);
 
-        if (disponible >= solicitado) {
-          document.getElementById("stockSuficiente").innerHTML += 
-            `<p class="text-success"><span class="text-dark">Hilo ${codigo}: ${disponible} disponibles</p>`;
-        } else if (disponible > 0) {
-          document.getElementById("stockInsuficiente").innerHTML += 
-            `<p class="text-warning"><span class="text-dark">Hilo ${codigo}: ${disponible} disponibles, faltan ${faltante}</p>`;
+        if (yaVerificados.has(codigo)) return; // No repite resultados
+        yaVerificados.add(codigo);
+
+        const encontrado = inventario.find(h => h.codigo_color === codigo);
+
+        if (encontrado) {
+          const disponible = parseInt(encontrado.Cantidad, 10);
+          const faltante = solicitado - disponible;
+
+          if (disponible >= solicitado) {
+            document.getElementById("stockSuficiente").innerHTML += 
+              `<p class="text-success">Hilo ${codigo}: ${disponible} disponibles</p>`;
+          } else if (disponible > 0) {
+            document.getElementById("stockInsuficiente").innerHTML += 
+              `<p class="text-warning">Hilo ${codigo}: ${disponible} disponibles, faltan ${faltante}</p>`;
+          } else {
+            document.getElementById("sinStock").innerHTML += 
+              `<p class="text-danger">Hilo ${codigo}: Sin stock disponible</p>`;
+          }
         } else {
           document.getElementById("sinStock").innerHTML += 
-            `<p class="text-danger"><span class="text-dark">Hilo ${codigo}: Sin stock disponible</p>`;
+            `<p class="text-danger">Hilo ${codigo}: No encontrado en inventario</p>`;
         }
-      } else {
-        document.getElementById("sinStock").innerHTML += 
-          `<p class="text-danger">Hilo ${codigo}: No encontrado en inventario</p>`;
-      }
-    });
+      });
 
-  } catch (error) {
-    document.getElementById("resultadoInventario").innerHTML = "Error al cargar el inventario.";
-    console.error(error);
+    } catch (error) {
+      document.getElementById("resultadoInventario").innerHTML = "Error al cargar el inventario.";
+      console.error(error);
+    }
   }
 });
+
 
 // Guardar hilos adicionados a mano
 document.getElementById("guardar-patron").addEventListener("click", function () {
