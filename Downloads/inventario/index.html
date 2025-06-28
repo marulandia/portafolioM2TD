@@ -16,7 +16,12 @@
     <section id="inventario"> <!-- aporta la información semántica de la estructura del contenido -->
 
       <!-- Botonera de filtros por grupo de colores -->
-      <div id="filtros" class="botonera-grupo">
+      <div id="filtros" class="botonera-grupo"> <!-- div es el contenedor de los botones -->
+        <!-- Cada botón tiene un atributo data-grupo con su categoría. 
+        El atributo data-grupo será usado por JavaScript para identificar qué filtro aplicar 
+        La clase btn-filtro será estilizada en CSS 
+        Las clases permiten identificar y agrupar elementos para aplicarles estilos específicos en CSS 
+        o manipularlos fácilmente con JS-->
         <button data-grupo="todos" id="mostrar-todos" class="btn">Mostrar Todos</button>
         <button data-grupo="G1" class="btn-filtro">Rojos oscuros</button>
         <button data-grupo="G2" class="btn-filtro">Rojos</button>
@@ -42,14 +47,14 @@
       <table id="tabla-inventario">
         <thead>
           <tr>
-            <th>Código color</th>
-            <th>Descripción</th>
-            <th>Color</th>
-            <th>Cantidad</th>
-            <th>Resultado</th>
+            <th>Código color</th> <!-- Código del hilo -->
+            <th>Descripción</th> <!-- Nombre o tipo de color -->
+            <th>Color</th> <!-- Color visual del hilo -->
+            <th>Cantidad</th> <!-- Cantidad disponible -->
+            <th>Resultado</th> <!-- Resultado del cálculo de stock -->
           </tr>
         </thead>
-        <tbody></tbody>
+        <tbody></tbody> <!-- Se llena dinámicamente con JavaScript -->
       </table>
     </section>
 
@@ -58,25 +63,30 @@
       <h2>Buscador de hilos</h2>
       <a href="src/patrones.html">SELECCIONA PATRONES</a>
 
-      <!-- Galería -->
+
+      <!-- Galería de imágenes en miniatura (con modal ampliable) 
+       Las clases galeria, miniatura, modal serán estilizadas en CSS
+       Los eventos de los botones serán manejados por JavaScript
+       Los IDs codigo y cantidad serán usados por JS para obtener valores. -->
       <div class="galeria" id="galeria-hilos">
+        <!-- Cada imagen tiene ID único e índice para navegación -->
         <img src="imagenes/hilo1.jpeg" id="img-0" data-index="0" class="miniatura" alt="Hilo 1">
         <img src="imagenes/hilo2.jpeg" id="img-1" data-index="1" class="miniatura" alt="Hilo 2">
         <img src="imagenes/hilo3.jpeg" id="img-2" data-index="2" class="miniatura" alt="Hilo 3">
         <img src="imagenes/hilo4.jpeg" id="img-3" data-index="3" class="miniatura" alt="Hilo 4">
       </div>
 
-      <!-- Modal para imágenes -->
+      <!-- Modal: visualización grande de imagen + navegación -->
       <div class="modal">
-        <span class="close">x</span>
-        <img src="imagenes/hilo1.jpeg" alt="Imagen Modal" class="image-modal">
-        <div class="modal-nav">
+        <span class="close">x</span> <!-- Botón para cerrar el modal -->
+        <img src="imagenes/hilo1.jpeg" alt="Imagen Modal" class="image-modal"> <!-- Imagen ampliada -->
+        <div class="modal-nav"> <!-- Navegación entre imágenes -->
           <button id="prev"> &lt; Anterior </button>
           <button id="next"> Siguiente &gt; </button>
         </div>
       </div>
 
-      <!-- Formulario de registro de hilo -->
+      <!-- Formulario para ingresar código y cantidad -->
       <form id="formRegistro" class="formulario-flex">
         <div class="campo-formulario">
           <label for="codigo">Código:</label>
@@ -88,91 +98,122 @@
         </div>
       </form>
 
-      <!-- Botón para registrar hilo -->
+      <!-- Botón para registrar la entrada -->
       <div class="botonera">
         <button type="button" id="btnRegistrar" class="btn">Registrar</button>
       </div>
 
-      <!-- Resumen de stock -->
-      <div id="resumen" class="mt-5">
-        <h3 class="text-success">✅ Códigos con stock suficiente</h3>
-        <table class="table table-bordered">
-          <thead class="table-success">
-            <tr><th>Código</th><th>Resultado</th></tr>
-          </thead>
-          <tbody id="tablaSuficiente"></tbody>
-        </table>
+      <!-- Sección de resumen de stock -->
+<div id="resumen" class="mt-5">
 
-        <h3 class="text-warning">⚠️ Códigos con stock insuficiente</h3>
-        <table class="table table-bordered">
-          <thead class="table-warning">
-            <tr><th>Código</th><th>Solicitado</th><th>Disponible</th><th>Faltante</th><th>Resultado</th></tr>
-          </thead>
-          <tbody id="tablaInsuficiente"></tbody>
-        </table>
+  <!-- Tabla para cuando es STOCK SUFICIENTE -->
+  <h3 class="text-success">✅ Códigos con stock suficiente</h3>
+  <table class="table table-bordered">
+    <thead class="table-success">
+      <tr>
+        <th>Código</th>
+        <th>Resultado</th>
+      </tr>
+    </thead>
+    <tbody id="tablaSuficiente"></tbody>
+  </table>
 
-        <h3 class="text-danger">❌ Códigos sin stock</h3>
-        <table class="table table-bordered">
-          <thead class="table-danger">
-            <tr><th>Código</th><th>Solicitado</th><th>Disponible</th><th>Faltante</th><th>Resultado</th></tr>
-          </thead>
-          <tbody id="tablaSinStock"></tbody>
-        </table>
-      </div>
+  <!-- Tabla para cuando es STOCK INSUFICIENTE -->
+  <h3 class="text-warning">⚠️ Códigos con stock insuficiente</h3>
+  <table class="table table-bordered">
+    <thead class="table-warning">
+      <tr>
+        <th>Código</th>
+        <th>Solicitado</th>
+        <th>Disponible</th>
+        <th>Faltante</th>
+        <th>Resultado</th>
+      </tr>
+    </thead>
+    <tbody id="tablaInsuficiente"></tbody>
+  </table>
 
-      <!-- Costos -->
+  <!-- Tabla para cuando es SIN STOCK -->
+  <h3 class="text-danger">❌ Códigos sin stock</h3>
+  <table class="table table-bordered">
+    <thead class="table-danger">
+      <tr>
+        <th>Código</th>
+        <th>Solicitado</th>
+        <th>Disponible</th>
+        <th>Faltante</th>
+        <th>Resultado</th>
+      </tr>
+    </thead>
+    <tbody id="tablaSinStock"></tbody>
+  </table>
+
+</div>
+
+      <!-- Visualización de costos calculados -->
       <div id="costos" style="margin-top: 20px;">
         <p><strong>Costo total del proyecto:</strong> <span id="costoTotal">-</span></p>
         <p><strong>Costo de hilos a comprar:</strong> <span id="costoFaltante">-</span></p>
       </div>
 
-      <!-- Vista previa de hilos -->
+      <!-- Vista previa dinámica de hilos ingresados -->
       <div id="preview-hilos" style="text-align: center; margin: 20px 0;"></div>
 
-      <!-- Botones adicionales -->
+      <!-- Botones de exportación y reestablecer -->
       <div class="botonera">
         <button id="btnExportar" class="btn">Exportar resultados a JSON</button>
         <button id="btnReestablecer" class="btn">Reestablecer</button>
-        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modalRestarInventario">Restar del inventario</button>
+        
+        <!-- Botón que abre el modal -->
+<div>
+        <button id="abrirModal">Restar hilos al inventario</button>
+        <button id="abrirModal2">Agregar hilos al inventario</button>
+</div>
+
+<!-- Modal eliminar hilos-->
+<div id="miModal" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar">&times;</span>
+     <h3>Restar hilo del inventario</h3>
+    <form id="formRestar">
+      <label for="codigoRestar">Código:</label>
+      <input type="text" id="codigoRestar" required><br><br>
+      <label for="cantidadRestar">Cantidad a restar:</label>
+      <input type="number" id="cantidadRestar" min="1" required><br><br>
+      <button type="submit">Confirmar resta</button>
+    </form>
+  </div>
+</div>
+
+<!-- Modal agregar hilos-->
+<div id="miModal2" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar">&times;</span>
+     <h3>Agregar hilo al inventario</h3>
+    <form id="formAgregar">
+      <label for="codigoAgregar">Código:</label>
+      <input type="text" id="codigoAgregar" required><br><br>
+      <label for="cantidadAgregar">Cantidad a restar:</label>
+      <input type="number" id="cantidadAgregar" min="1" required><br><br>
+      <button type="submit">Confirmar agregar</button>
+    </form>
+  </div>
+</div>
+
+
       </div>
 
-      <!-- Modal único para restar inventario -->
-      <div class="modal fade" id="modalRestarInventario" tabindex="-1" aria-labelledby="modalRestarInventarioLabel" aria-hidden="true">
-        <div class="modal-dialog">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h5 class="modal-title" id="modalRestarInventarioLabel">Restar hilo del inventario</h5>
-              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
-            </div>
-            <div class="modal-body">
-              <form id="form-restar-inventario">
-                <div class="mb-3">
-                  <label for="codigoRestar" class="form-label">Código del hilo</label>
-                  <input type="text" class="form-control" id="codigoRestar" required>
-                </div>
-                <div class="mb-3">
-                  <label for="cantidadRestar" class="form-label">Cantidad a restar</label>
-                  <input type="number" class="form-control" id="cantidadRestar" min="1" required>
-                </div>
-              </form>
-            </div>
-            <div class="modal-footer">
-              <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
-              <button class="btn btn-danger" id="confirmarResta">Confirmar resta</button>
-            </div>
-          </div>
-        </div>
+              <a href="documentos/tablacoloresDMC.pdf" download class="botonera-grupo">
+  Descargar Tabla de color DMC</a></div>
+
       </div>
-
-      <!-- Enlace para descargar tabla de colores -->
-      <a href="documentos/tablacoloresDMC.pdf" download class="botonera-grupo">Descargar Tabla de color DMC</a>
-
     </section>
   </div>
 </div>
 
-<!-- jQuery y JS personalizado -->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-<script src="inventario.js"></script>
+
+<!-- jQuery y script personalizado JS -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script> <!-- Librería jQuery desde CDN -->
+<script src="inventario.js"></script> <!-- Script propio que maneja lógica y quee stá en la carpeta -->
 </body>
 </html>
