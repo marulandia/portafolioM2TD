@@ -118,22 +118,33 @@ function actualizarResumenYCosto() {
 
       const nuevaFila = document.createElement("tr");
 
-      if (resultado === "✔") {
-        nuevaFila.innerHTML = `<td>${codigoFila}</td><td style="color: green;">✔</td>`;
-        tablaSuficiente.appendChild(nuevaFila);
-      } else if (resultado === "❌") {
-        nuevaFila.innerHTML = `
-          <td>${codigoFila}</td>
-          <td>${revisado.cantidad}</td>
-          <td>${disponible}</td>
-          <td>${faltante.toFixed(2)}</td>
-          <td style="color:red;">❌</td>`;
-        if (disponible === 0) {
-          tablaSinStock.appendChild(nuevaFila);
-        } else {
-          tablaInsuficiente.appendChild(nuevaFila);
-        }
-      }
+if (resultado === "✔") {
+  nuevaFila.innerHTML = `
+    <td>${codigoFila}</td>
+    <td>${disponible}</td>
+  `;
+  tablaSuficiente.appendChild(nuevaFila);
+} else if (resultado === "❌"|| resultado === "⚠️") {
+  const faltante = Math.max(0, revisado.cantidad - disponible);
+
+  if (disponible === 0) {
+    nuevaFila.innerHTML = `
+      <td>${codigoFila}</td>
+      <td>${faltante}</td>
+    `;
+    tablaSinStock.appendChild(nuevaFila);
+  } else {
+    nuevaFila.innerHTML = `
+      <td>${codigoFila}</td>
+      <td>${revisado.cantidad}</td>
+      <td>${disponible}</td>
+      <td>${faltante}</td>
+    `;
+    tablaInsuficiente.appendChild(nuevaFila);
+  }
+}
+
+
     }
   });
 
@@ -158,9 +169,19 @@ document.getElementById("btnRegistrar").addEventListener("click", function () {
     if (codigoFila === codigo) {
       encontrado = true;
       revisiones.push({ codigo: codigoFila, cantidad });
-      resultadoCelda.textContent = cantidad <= cantidadDisponible ? "✔" : "❌";
-      resultadoCelda.style.color = cantidad <= cantidadDisponible ? "green" : "red";
+      if (cantidadDisponible >= cantidad) {
+        resultadoCelda.textContent = "✔";
+        resultadoCelda.style.color = "green";
+      } else if (cantidadDisponible > 0) {
+        resultadoCelda.textContent = "⚠️";
+        resultadoCelda.style.color = "orange";
+      } else {
+        resultadoCelda.textContent = "❌";
+        resultadoCelda.style.color = "red";
+      }
+
     }
+
   });
 
   if (!encontrado) {
@@ -239,8 +260,9 @@ document.getElementById("btnReestablecer").addEventListener("click", function ()
     celda.textContent = "";
     celda.style.color = "";
   });
-  document.getElementById("tablaCheck").innerHTML = "";
-  document.getElementById("tablaCross").innerHTML = "";
+  document.getElementById("tablaSuficiente").innerHTML = "";
+  document.getElementById("tablaInsuficiente").innerHTML = "";
+  document.getElementById("tablaSinStock").innerHTML = "";
   document.getElementById("costoTotal").textContent = "-";
   document.getElementById("costoFaltante").textContent = "-";
   document.getElementById("codigo").value = "";

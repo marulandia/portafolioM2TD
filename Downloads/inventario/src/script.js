@@ -142,17 +142,17 @@ document.addEventListener("click", async (e) => {
 
           if (disponible >= solicitado) {
             document.getElementById("stockSuficiente").innerHTML += 
-              `<p class="text-success">Hilo ${codigo}: ${disponible} disponibles</p>`;
+              `<p class="text-dark">Hilo ${codigo}: ${disponible} disponibles</p>`;
           } else if (disponible > 0) {
             document.getElementById("stockInsuficiente").innerHTML += 
-              `<p class="text-warning">Hilo ${codigo}: ${disponible} disponibles, faltan ${faltante}</p>`;
+              `<p class="text-dark">Hilo ${codigo}: ${disponible} disponibles, faltan ${faltante}</p>`;
           } else {
             document.getElementById("sinStock").innerHTML += 
-              `<p class="text-danger">Hilo ${codigo}: Sin stock disponible</p>`;
+              `<p class="text-dark">Hilo ${codigo}: Sin stock disponible</p>`;
           }
         } else {
           document.getElementById("sinStock").innerHTML += 
-            `<p class="text-danger">Hilo ${codigo}: No encontrado en inventario</p>`;
+            `<p class=class="text-dark">Hilo ${codigo}: No encontrado en inventario</p>`;
         }
         
       });
