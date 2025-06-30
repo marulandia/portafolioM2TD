@@ -1,4 +1,41 @@
 [
+    {
+    "titulo": "Flor pequeña",
+    "imagen": "imagenes/Flor pequena.png",
+    "pdf": "documentos/patron_pensamiento.pdf",
+    "hilos": [
+      {
+        "codigo": "152",
+        "color": "#e2a099",
+        "cantidad": 1
+      },
+      {
+        "codigo": "225",
+        "color": "#ffdfd5",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3346",
+        "color": "#406a3a",
+        "cantidad": 1
+      },
+      {
+        "codigo": "370",
+        "color": "#b89d64",
+        "cantidad": 1
+      },
+      {
+        "codigo": "413",
+        "color": "#565656",
+        "cantidad": 1
+      },
+      {
+        "codigo": "647",
+        "color": "#b0a69c",
+        "cantidad": 1
+      }
+      ]
+    },
   {
     "titulo": "Pensamiento morado",
     "imagen": "imagenes/pensamiento morado.png",

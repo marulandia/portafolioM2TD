@@ -91,6 +91,7 @@ td.red { color: #c62828; }
   background-color: #fff;
   border-radius: 12px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  align-items: stretch;
 }
 
 /* === BOTONES === */
@@ -348,10 +349,17 @@ td.red { color: #c62828; }
     align-items: stretch;
   }
 
-  .btn-filtro {
-    width: 100%;
-    text-align: center;
-  }
+.btn-filtro {
+  padding: 8px 12px;
+  font-size: 13px;
+  width: 180px;
+  white-space: normal; /* Permite salto de línea */
+  text-align: center;
+  line-height: 1.2;
+  height: auto;
+  word-wrap: break-word;
+}
+
 }
 
 @media (max-width: 480px) {
