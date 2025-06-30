@@ -48,6 +48,70 @@ document.addEventListener("click", function (e) {
   }
 });
 
+
+// Cargar y renderizar los patrones desde el JSON
+fetch("patrones.json")
+  .then(res => res.json())
+  .then(patrones => {
+    const contenedor = document.getElementById("contenedor-patrones");
+
+    patrones.forEach((patron, index) => {
+      const activo = index === 0 ? "active" : "";
+
+      const filas = patron.hilos.map(hilo => `
+        <tr>
+          <td class="text-center">${hilo.codigo}</td>
+          <td class="text-center">
+            <span class="d-inline-block rounded-circle" style="width:20px; height:20px; background-color:${hilo.color}; border: 1px solid #ccc;"></span>
+          </td>
+          <td class="text-center">${hilo.cantidad}</td>
+          <td class="text-center">
+            <button class="btn btn-outline-ghost btn-sm eliminar-fila">✖</button>
+          </td>
+        </tr>
+      `).join("");
+
+      const slide = document.createElement("div");
+      slide.className = `carousel-item ${activo}`;
+      slide.innerHTML = `
+        <div class="row align-items-start g-4">
+          <div class="col-md-6 text-center">
+            <h4 class="mb-3">${patron.titulo}</h4>
+            <img src="${patron.imagen}" class="img-fluid rounded shadow" alt="${patron.titulo}">
+            <div>
+              <a href="${patron.pdf}" download class="btn btn-primary mt-3">Descargar patrón en PDF</a>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <table class="table table-bordered tabla-patrones">
+              <thead class="table-secondary">
+                <tr>
+                  <th class="text-center">Código hilo</th>
+                  <th class="text-center">Color</th>
+                  <th class="text-center">Cantidad</th>
+                  <th class="text-center">Eliminar</th>
+                </tr>
+              </thead>
+              <tbody>${filas}</tbody>
+            </table>
+            <div class="d-flex gap-2">
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalFormulario">Agregar hilos</button>
+              <button class="btn btn-primary guardar-patron">Guardar nueva lista</button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      contenedor.appendChild(slide);
+    });
+  })
+  .catch(err => {
+    console.error("❌ Error al cargar patrones:", err);
+    document.getElementById("contenedor-patrones").innerHTML = "<p class='text-danger'>Error al cargar patrones</p>";
+  });
+
+
+
 // ✅ Verificar inventario del patrón activo
 document.addEventListener("click", async (e) => {
   if (e.target && e.target.id === "verificarInventario") {
@@ -57,7 +121,8 @@ document.addEventListener("click", async (e) => {
 
     try {
       const res = await fetch("inventario_hilos_dmc.json");
-      const inventario = await res.json();
+      const inventario = JSON.parse(JSON.stringify(inventarioOriginal)); // copia profunda segura
+
 
       const filas = document.querySelectorAll(".carousel-item.active .tabla-patrones tbody tr");
       let yaVerificados = new Set();
@@ -89,6 +154,7 @@ document.addEventListener("click", async (e) => {
           document.getElementById("sinStock").innerHTML += 
             `<p class="text-danger">Hilo ${codigo}: No encontrado en inventario</p>`;
         }
+        
       });
 
     } catch (error) {
@@ -97,6 +163,22 @@ document.addEventListener("click", async (e) => {
     }
   }
 });
+
+// 🔁 Recargar inventario original al cambiar de patrón en el carrusel
+document.querySelector('#miCarrusel').addEventListener('slid.bs.carousel', async () => {
+  try {
+    const res = await fetch("inventario_hilos_dmc.json");
+    inventarioOriginal = await res.json();
+
+    // Limpia los resultados anteriores
+    document.getElementById("stockSuficiente").innerHTML = "";
+    document.getElementById("stockInsuficiente").innerHTML = "";
+    document.getElementById("sinStock").innerHTML = "";
+  } catch (error) {
+    console.error("❌ Error al recargar el inventario en cambio de patrón:", error);
+  }
+});
+
 
 // ✅ Guardar patrón en localStorage
 document.getElementById("guardar-patron").addEventListener("click", function () {

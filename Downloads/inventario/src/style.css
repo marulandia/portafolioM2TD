@@ -127,3 +127,17 @@ h3 {
   justify-content: space-between;
   gap: 10px;
 }
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: black;      /* Cambia el color de las flechas */
+  background-size: 100% 100%;   /* Asegura el tamaño */
+  border-radius: 50%;           /* Opcional: hace que se vean redondas */
+  width: 40px;
+  height: 40px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%; /* Acerca las flechas al borde */
+}

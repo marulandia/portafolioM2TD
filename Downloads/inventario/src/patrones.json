@@ -1,0 +1,260 @@
+[
+  {
+    "titulo": "Pensamiento morado",
+    "imagen": "imagenes/pensamiento morado.png",
+    "pdf": "documentos/patron_pensamiento.pdf",
+    "hilos": [
+      {
+        "codigo": "209",
+        "color": "#a37ba7",
+        "cantidad": 1
+      },
+      {
+        "codigo": "210",
+        "color": "#c39fc3",
+        "cantidad": 1
+      },
+      {
+        "codigo": "327",
+        "color": "#633666",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3345",
+        "color": "#1b5915",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3347",
+        "color": "#71935c",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3776",
+        "color": "#cf7939",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3837",
+        "color": "#6c3a6e",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3852",
+        "color": "#cd9d37",
+        "cantidad": 1
+      },
+      {
+        "codigo": "402",
+        "color": "#f7a777",
+        "cantidad": 1
+      },
+      {
+        "codigo": "934",
+        "color": "#313919",
+        "cantidad": 1
+      },
+      {
+        "codigo": "945",
+        "color": "#fbd5bb",
+        "cantidad": 1
+      },
+      {
+        "codigo": "B5200",
+        "color": "#ffffff",
+        "cantidad": 1
+      }
+    ]
+  },
+  {
+    "titulo": "Géranium rouge",
+    "imagen": "imagenes/Géranium rouge.png",
+    "pdf": "documentos/patron_pensamiento.pdf",
+    "hilos": [
+      {
+        "codigo": "164",
+        "color": "#c8d8b8",
+        "cantidad": 1
+      },
+      {
+        "codigo": "321",
+        "color": "#c72b3b",
+        "cantidad": 1
+      },
+      {
+        "codigo": "369",
+        "color": "#d7edcc",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3706",
+        "color": "#ffadbc",
+        "cantidad": 1
+      },
+      {
+        "codigo": "498",
+        "color": "#a7132b",
+        "cantidad": 1
+      },
+      {
+        "codigo": "666",
+        "color": "#666d4f",
+        "cantidad": 1
+      },
+      {
+        "codigo": "699",
+        "color": "#056517",
+        "cantidad": 1
+      },
+      {
+        "codigo": "701",
+        "color": "#3f8f29",
+        "cantidad": 1
+      },
+      {
+        "codigo": "892",
+        "color": "#ff798c",
+        "cantidad": 1
+      },
+      {
+        "codigo": "989",
+        "color": "#8da675",
+        "cantidad": 1
+      }
+    ]
+  },
+  {
+    "titulo": "Flor salvaje",
+    "imagen": "imagenes/Flor salvaje.png",
+    "pdf": "documentos/PAT1326_2.pdf",
+    "hilos": [
+      {
+        "codigo": "3041",
+        "color": "#956f7c",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3042",
+        "color": "#b79da7",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3743",
+        "color": "#d7cbd3",
+        "cantidad": 1
+      },
+      {
+        "codigo": "520",
+        "color": "#666d4f",
+        "cantidad": 1
+      },
+      {
+        "codigo": "522",
+        "color": "#969e7e",
+        "cantidad": 1
+      }
+    ]
+  },
+  {
+    "titulo": "Pensamientos decorativos",
+    "imagen": "imagenes/Pensamientos decorativos.png",
+    "pdf": "documentos/PAT1326_2.pdf",
+    "hilos": [
+      {
+        "codigo": "209",
+        "color": "#a37ba7",
+        "cantidad": 1
+      },
+      {
+        "codigo": "210",
+        "color": "#c39fc3",
+        "cantidad": 1
+      },
+      {
+        "codigo": "211",
+        "color": "#e3cbe3",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3078",
+        "color": "#fdf9cd",
+        "cantidad": 1
+      },
+      {
+        "codigo": "310",
+        "color": "#000000",
+        "cantidad": 1
+      },
+      {
+        "codigo": "327",
+        "color": "#633666",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3346",
+        "color": "#406a3a",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3347",
+        "color": "#71935c",
+        "cantidad": 1
+      },
+      {
+        "codigo": "3348",
+        "color": "#ccd9b1",
+        "cantidad": 1
+      },
+      {
+        "codigo": "336",
+        "color": "#728256",
+        "cantidad": 1
+      },
+      {
+        "codigo": "552",
+        "color": "#803a6b",
+        "cantidad": 1
+      },
+      {
+        "codigo": "553",
+        "color": "#a3638b",
+        "cantidad": 1
+      },
+      {
+        "codigo": "725",
+        "color": "#ffc840",
+        "cantidad": 1
+      },
+      {
+        "codigo": "726",
+        "color": "#fdd755",
+        "cantidad": 1
+      },
+      {
+        "codigo": "809",
+        "color": "#94a8c6",
+        "cantidad": 1
+      },
+      {
+        "codigo": "813",
+        "color": "#a1c2d7",
+        "cantidad": 1
+      },
+      {
+        "codigo": "828",
+        "color": "#c5e8ed",
+        "cantidad": 1
+      },
+      {
+        "codigo": "902",
+        "color": "#822637",
+        "cantidad": 1
+      },
+      {
+        "codigo": "Blanc",
+        "color": "#ffffff",
+        "cantidad": 1
+      }
+    ]
+  }
+]
