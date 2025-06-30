@@ -148,9 +148,10 @@ td.red { color: #c62828; }
 
 /* === FORMULARIO FLEX === */
 .formulario-flex {
+  margin-top: 20px;
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 40px;
   align-items: flex-end;
 }
 
@@ -158,6 +159,7 @@ td.red { color: #c62828; }
   display: flex;
   flex-direction: column;
   min-width: 150px;
+  gap: 5px;
 }
 
 /* === GALERÍAS Y MINIATURAS === */
@@ -232,26 +234,40 @@ td.red { color: #c62828; }
   position: fixed;
   z-index: 1000;
   left: 0; top: 0;
-  width: 100%; height: 100%;
-  background-color: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  justify-content: center;  /* Centramos horizontalmente */
+  align-items: center;      /* Centramos verticalmente */
+  display: flex;            /* Importante: flex para centrar */
 }
 
 /* Contenido del modal */
+.image-modal {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;      /* Asegura que se rellene el área sin deformar demasiado */
+  margin: 0 auto;
+  display: block;
+  border-radius: 8px;
+}
+
+
 .modal-contenido {
   background-color: #fff;
-  margin: 15% auto;
   padding: 20px;
-  width: 90%;              /* Más flexible en pantallas pequeñas */
-  max-width: 400px;
+  width: auto;
+  max-width: 90vw;
   border-radius: 8px;
   box-shadow: 0 0 10px #000;
   position: relative;
-  box-sizing: border-box;  /* <-- Importante para que padding no sobrepase */
+  text-align: center;
+  box-sizing: border-box;
 }
 
 .modal-contenido input,
 .modal-contenido button {
-  width: 100%;             /* Que ocupe el 100% del ancho interno */
+  width: 300px;             /* Que ocupe el 100% del ancho interno */
   box-sizing: border-box;  /* Incluye padding en el ancho total */
 }
 
@@ -271,13 +287,26 @@ td.red { color: #c62828; }
 }
 
 /* Navegación dentro del modal (si aplica) */
+.modal-nav {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
 .modal-nav button {
-  background: #4CAF50;
+  background-color: #4CAF50;
+  color: white;
   border: none;
-  font-size: 20px;
-  margin: 10px;
-  padding: 10px;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 8px;
   cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.modal-nav button:hover {
+  background-color: #388e3c;
 }
 
 /* === MEDIA QUERIES === */
@@ -306,10 +335,12 @@ td.red { color: #c62828; }
   .formulario-flex {
     flex-direction: column;
     align-items: stretch;
+    gap: 20px;
   }
 
   .campo-formulario {
     width: 100%;
+    gap: 20px;
   }
 
   #filtros {

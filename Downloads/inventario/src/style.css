@@ -2,9 +2,8 @@ h3 {
   margin-top: 16px;
   margin-bottom: 4px;
   color: #333;
-  text-align: left; /* <-- esto centra el texto */
+  text-align: left; /* Alinea el texto a la izquierda */
 }
-
 
 #patrones {
   padding: 20px;
@@ -16,19 +15,19 @@ h3 {
 
 .patron-flex {
   display: flex;
-  gap: 30px;
+  gap: 40px;
   align-items: flex-start;
+  flex-wrap: wrap;
   background-color: #fff;
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  flex-wrap: wrap;
 }
 
 .patron-imagen img {
-  max-width: 220px;
-  border-radius: 10px;
-  border: 1px solid #ddd;
+  max-width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
 }
 
 .patron-info {
@@ -42,19 +41,6 @@ h3 {
 .patron-info ul {
   list-style: square;
   padding-left: 20px;
-}
-
-.patron-flex {
-  display: flex;
-  gap: 40px;
-  align-items: flex-start;
-  flex-wrap: wrap;
-}
-
-.patron-imagen img {
-  max-width: 250px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
 }
 
 .tabla-patrones {
@@ -87,8 +73,57 @@ h3 {
 
 .zoom-hover:hover {
   transform: scale(2.0);
-  z-index: 10;
+  z-index: 999;
   position: relative;
 }
 
+/* MODAL DE GALERÍA */
+#modalGaleria {
+  display: none; /* Esto lo oculta por defecto */
+  position: fixed;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+}
 
+
+.modal-contenido {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  position: relative;
+  text-align: center;
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.imagen-modal {
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.cerrar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.navegacion-modal {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}

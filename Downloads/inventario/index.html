@@ -23,15 +23,15 @@
         Las clases permiten identificar y agrupar elementos para aplicarles estilos específicos en CSS 
         o manipularlos fácilmente con JS-->
         <button data-grupo="todos" id="mostrar-todos" class="btn">Mostrar Todos</button>
-        <button data-grupo="G1" class="btn-filtro">Rojos oscuros</button>
-        <button data-grupo="G2" class="btn-filtro">Rojos</button>
-        <button data-grupo="G3" class="btn-filtro">Rosados</button>
+        <button data-grupo="G1" class="btn-filtro">Rojo</button>
+        <button data-grupo="G2" class="btn-filtro">Rosados</button>
+        <button data-grupo="G3" class="btn-filtro">Rojos oscuros</button>
         <button data-grupo="G4" class="btn-filtro">Morados</button>
-        <button data-grupo="G5" class="btn-filtro">Morados y azules claros</button>
-        <button data-grupo="G6" class="btn-filtro">Azules</button>
-        <button data-grupo="G7" class="btn-filtro">Azules oscuros</button>
+        <button data-grupo="G5" class="btn-filtro">Azules claros</button>
+        <button data-grupo="G6" class="btn-filtro">Azules oscuros</button>
+        <button data-grupo="G7" class="btn-filtro">Turquesa</button>
         <button data-grupo="G8" class="btn-filtro">Verdes grises</button>
-        <button data-grupo="G9" class="btn-filtro">Turquesas y verdes</button>
+        <button data-grupo="G9" class="btn-filtro">Verdes</button>
         <button data-grupo="G10" class="btn-filtro">Verdes oscuros</button>
         <button data-grupo="G11" class="btn-filtro">Verdes marrones</button>
         <button data-grupo="G12" class="btn-filtro">Marrones claros</button>
@@ -40,7 +40,7 @@
         <button data-grupo="G15" class="btn-filtro">Marrón</button>
         <button data-grupo="G16" class="btn-filtro">Marrones oscuros</button>
         <button data-grupo="G17" class="btn-filtro">Grises</button>
-        <button data-grupo="G18" class="btn-filtro">Negros</button>   
+        <button data-grupo="G18" class="btn-filtro">Negros</button> 
       </div>
 
       <!-- Tabla de inventario principal -->
@@ -77,14 +77,18 @@
       </div>
 
       <!-- Modal: visualización grande de imagen + navegación -->
-      <div class="modal">
-        <span class="close">x</span> <!-- Botón para cerrar el modal -->
-        <img src="imagenes/hilo1.jpeg" alt="Imagen Modal" class="image-modal"> <!-- Imagen ampliada -->
-        <div class="modal-nav"> <!-- Navegación entre imágenes -->
-          <button id="prev"> &lt; Anterior </button>
-          <button id="next"> Siguiente &gt; </button>
-        </div>
-      </div>
+<div class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar">&times;</span>
+    <img class="image-modal" src="imagenes/hilo1.jpeg" alt="Vista previa">
+    <div class="modal-nav">
+      <button id="prev">&lt; Anterior</button>
+      <button id="next">Siguiente &gt;</button>
+    </div>
+  </div>
+</div>
+
+
 
       <!-- Formulario para ingresar código y cantidad -->
       <form id="formRegistro" class="formulario-flex">
@@ -163,45 +167,34 @@
       <div class="botonera">
         <button id="btnExportar" class="btn">Exportar resultados a JSON</button>
         <button id="btnReestablecer" class="btn">Reestablecer</button>
-        
-        <!-- Botón que abre el modal -->
-<div>
-        <button id="abrirModal">Restar hilos al inventario</button>
-        <button id="abrirModal2">Agregar hilos al inventario</button>
+              </div>
+
+<!-- Agregar hilo -->
+<form id="formAgregarDirecto" class="formulario-flex">
+  <div class="campo-formulario">
+  <label for="codigoAgregar">Código:</label>
+  <input type="text" id="codigoAgregar" placeholder="Código color" required>
 </div>
-
-<!-- Modal eliminar hilos-->
-<div id="miModal" class="modal">
-  <div class="modal-contenido">
-    <span class="cerrar">&times;</span>
-     <h3>Restar hilo del inventario</h3>
-    <form id="formRestar">
-      <label for="codigoRestar">Código:</label>
-      <input type="text" id="codigoRestar" required><br><br>
-      <label for="cantidadRestar">Cantidad a restar:</label>
-      <input type="number" id="cantidadRestar" min="1" required><br><br>
-      <button type="submit">Confirmar resta</button>
-    </form>
-  </div>
+  <div class="campo-formulario">
+  <label for="cantidadAgregar">Cantidad:</label>
+  <input type="number" id="cantidadAgregar" placeholder="Cantidad requerida" min="1" required>
 </div>
+  <button type="submit" class="btn">Agregar</button>
+</form>
 
-<!-- Modal agregar hilos-->
-<div id="miModal2" class="modal">
-  <div class="modal-contenido">
-    <span class="cerrar">&times;</span>
-     <h3>Agregar hilo al inventario</h3>
-    <form id="formAgregar">
-      <label for="codigoAgregar">Código:</label>
-      <input type="text" id="codigoAgregar" required><br><br>
-      <label for="cantidadAgregar">Cantidad a restar:</label>
-      <input type="number" id="cantidadAgregar" min="1" required><br><br>
-      <button type="submit">Confirmar agregar</button>
-    </form>
-  </div>
+
+<!-- Restar hilo -->
+<form id="formRestarDirecto" class="formulario-flex">
+  <div class="campo-formulario">
+  <label for="codigoRestar">Código:</label>
+  <input type="text" id="codigoRestar" placeholder="Código color" required>
 </div>
-
-
-      </div>
+  <div class="campo-formulario">
+  <label for="cantidadRestar">Cantidad:</label>
+  <input type="number" id="cantidadRestar" placeholder="Cantidad a restar" min="1" required>
+</div>
+  <button type="submit" class="btn">Restar</button>
+</form>
 
               <a href="documentos/tablacoloresDMC.pdf" download class="botonera-grupo">
   Descargar Tabla de color DMC</a></div>
