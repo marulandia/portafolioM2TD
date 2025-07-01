@@ -46,7 +46,11 @@ $(document).ready(function () {
 $(".miniatura").click(function () {
   indexActual = parseInt($(this).attr("data-index"));
   mostrarImagen(indexActual);
-  $(".modal").fadeIn(); // Se muestra el modal (centrado si CSS es correcto)
+  $(".modal")
+    .css("display", "flex")
+    .hide()
+    .fadeIn();
+   // Se muestra el modal (centrado si CSS es correcto)
 });
 
   // Navegación hacia la siguiente imagen

@@ -239,8 +239,7 @@ td.red { color: #c62828; }
   height: 100%;
   background-color: rgba(0, 0, 0, 0.7);
   justify-content: center;  /* Centramos horizontalmente */
-  align-items: center;      /* Centramos verticalmente */
-  display: flex;            /* Importante: flex para centrar */
+  align-items: center;      /* Centramos verticalmente */           /* Importante: flex para centrar */
 }
 
 /* Contenido del modal */
